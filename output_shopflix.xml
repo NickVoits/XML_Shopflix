@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mywebstore>
-	<created_at>2026-12-24 16:05</created_at>
+	<created_at>2026-12-24 16:08</created_at>
 	<product>
 		<SKU>31023</SKU>
 		<EAN>5201261231843</EAN>
@@ -2432,36 +2432,6 @@ pH = 7,6
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
-		<SKU>57501</SKU>
-		<EAN>5200000007602</EAN>
-		<Name>Βυζαντινό Νάμα Κρασί Θείας Ευχαριστίας Ερυθρό Γλυκό 375ml</Name>
-		<URL>https://www.skroutz.gr/s/49058812/Vyzantino-Ekklisiastiko-Eidos-375ml-1702.html</URL>
-		<Image>https://a.scdn.gr/images/sku_images/093092/93092404/xlarge_20240409143406_c69b5ab0.jpeg</Image>
-		<Price>4.0508475</Price>
-		<Category>Κρασιά</Category>
-		<Manufacturer>ΝΑΜΑ ΒΥΖΑΝΤΙΝΟ</Manufacturer>
-		<MPN>57501-01</MPN>
-		<Description>Το ΒΥΖΑΝΤΙΝΟ είναι αμπελοοινικό προϊόν που παράγεται στην Ελλάδα χωρίς προσθήκη αλκοόλης.
-
-Συστατικά:
-
-Ερυθρός οίνος
-Συμπυκνωμένο γλεύκος σταφύλης
-Άρωμα βανίλιας
-Η παραγωγή του ξεκίνησε το 1998 με στόχο να δημιουργηθεί ένα εξειδικευμένο εκκλησιαστικό κρασί, με χαμηλή οξύτητα, ιδανικό για μακροχρόνια χρήση. Επιλέχθηκε η ποικιλία του μοσχάτου Τύρναβου για την παραγωγή ενός πορφυρού και ευώδους οίνου που διαθέτει χαρακτηριστική φρουτώδη γεύση.
-
-Το Νάμα Βυζαντινό έχει χαμηλό αλκοολικό βαθμό για να μην προκαλεί ζαλάδα και υψηλή περιεκτικότητα σε φυσικά σάκχαρα, διατηρώντας τη γλυκύτητά του ακόμα και μετά την προσθήκη ζέοντος ύδατος. Περιέχει αποκλειστικά φυσικά ζάχαρα σταφυλιού.
-
-Οινολογικά Χαρακτηριστικά:
-
-Αλκοολικός Βαθμός: 10% Vol
-Σάκχαρα: 310 gr/lit
-Ολική οξύτητα: 3,65 gr/lit
-Ph: 3,55</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
 		<SKU>581611</SKU>
 		<EAN>5202548501031</EAN>
 		<Name>Τσιλιλής Αφρώδης Οίνος Bianconero Λευκό Ημίξηρο 200ml  Μοσχάτο Αμβούργου</Name>
@@ -3899,20 +3869,6 @@ pH: 3.45
 		<MPN>4801001-01</MPN>
 		<Description>Με τη φωτεινή κιτρινοπράσινη απόχρωση του, το Sauvignon Blanc μας με 0% Αλκοόλ σαγηνεύει με την πρώτη ματιά. Η μύτη είναι αρωματική, αποκαλύπτοντας νότες λευκών φρούτων, εσπεριδοειδών και λευκών λουλουδιών. Στο στόμα, είναι ισορροπημένο, με ευχάριστη οξύτητα που ενισχύει τη φρεσκάδα του.</Description>
 		<Quantity>5</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>480100201</SKU>
-		<EAN>3760189782414</EAN>
-		<Name>Divin Origine Ροζέ Ξηρό Χωρίς Αλκοόλ 750ml Blend</Name>
-		<URL>https://www.divinnolow.com/products/divin-rose-0-0/</URL>
-		<Image>https://cdn11.bigcommerce.com/s-oyi93ews/images/stencil/original/products/19234/14965/2024-08-19-15.11.20__35097.1724175089.png?c=2</Image>
-		<Price>10.56</Price>
-		<Category>Κρασιά</Category>
-		<Manufacturer>Divin  </Manufacturer>
-		<MPN>4801002-01</MPN>
-		<Description>Αυτό το ροζέ κρασί με 0% Αλκοόλ ενθουσιάζει με τα έντονα αρώματα κόκκινων φρούτων, με έντονες νότες βατόμουρου, άγριων φραουλών και μια δροσιστική πινελιά εσπεριδοειδών. Στο στόμα, είναι ζωντανό, τραγανό και προσφέρει μια αναζωογονητική φρεσκάδα.</Description>
-		<Quantity>0</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -5820,20 +5776,6 @@ H ρετρό συσκευασία του, απομίμηση μιας φιάλη
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
-		<SKU>55612</SKU>
-		<EAN>8000400203782</EAN>
-		<Name>Averna Amaro Siciliano Λικέρ 29% 700ml</Name>
-		<URL>https://www.skroutz.gr/s/5506854/Averna-Amaro-Liker-29-700ml.html</URL>
-		<Image>https://b.scdn.gr/images/sku_main_images/005506/5506854/xlarge_20211102202012_averna_amaro_liker_700ml.jpeg</Image>
-		<Price>18.29</Price>
-		<Category>Ποτά</Category>
-		<Manufacturer>Averna</Manufacturer>
-		<MPN>55600-12</MPN>
-		<Description>Από το 1868, το Amaro Averna αντιπροσωπεύει την πραγματική τέχνη της Σικελίας, με μια ιστορία που έχει τις ρίζες της στην κληρονομιά και την παράδοση. Η συνταγή του μεταφέρει τις γεύσεις και τα αρώματα της γής από την οποία προέρχεται και έχει γίνει αναγκαίο σε κάθε ιταλικό σπίτι, που μεταφέρεται από γενιά σε γενιά. Καταναλώνεται ιδανικά με πάγο σε χαμηλό ποτήρι και με μια φέτα πορτοκάλι.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
 		<SKU>55615</SKU>
 		<EAN>promitheas-40341002</EAN>
 		<Name>Underberg Digestive Λικέρ 20ml</Name>
@@ -5905,41 +5847,6 @@ H ρετρό συσκευασία του, απομίμηση μιας φιάλη
 Χώρα προέλευσης : Ελλάδα
 
 Αλκοόλ: 40%</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>55751</SKU>
-		<EAN>3024482270109</EAN>
-		<Name>Remy Martin V.S.O.P. Κονιάκ 20 Ετών 40% 700ml</Name>
-		<URL>https://www.skroutz.gr/s/5690124/Remy-Cointreau-Martin-V-S-O-P-Koniak-20-Eton-40-700ml.html</URL>
-		<Image>https://c.scdn.gr/images/sku_main_images/005690/5690124/xlarge_20211227084041_remy_cointreau_martin_v_s_o_p_koniak_700ml.jpeg</Image>
-		<Price>42.99</Price>
-		<Category>Ποτά</Category>
-		<Manufacturer>Remy Martin</Manufacturer>
-		<MPN>55700-51</MPN>
-		<Description>Remy Martin V.S.O.P Κονιάκ 0.70ml
-
-Η Rémy Martin παράγει τα λεγόμενα Champagne Cognac από τις περιοχές Grande και Petite Champagne της Γαλλίας εδώ και 280 χρόνια. Θεωρείται από τους σημαντικότερους παραγωγούς κονιάκ, με μεγάλη γκάμα προϊόντων και πιστούς φίλους.
-
-Χρώμα: ζωηρό χρυσαφί
-Αρώματα: βανίλια, καλοκαιρινά φρούτα, ώριμα αχλάδια, βερίκοκα, βιολέτα
-Υφή: μεταξένια
-Τελείωμα: ισορροπημένο</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>55753</SKU>
-		<EAN>3245990250203</EAN>
-		<Name>Hennessy V.S. Κονιάκ 40% 700ml</Name>
-		<URL>https://www.skroutz.gr/s/21439628/Hennessy-Koniak-se-Kouti-40-700ml.html</URL>
-		<Image>https://c.scdn.gr/images/sku_main_images/021439/21439628/xlarge_20201125113245_hennessy_v_s_gift_box_koniak_700ml.jpeg</Image>
-		<Price>41.99</Price>
-		<Category>Ποτά</Category>
-		<Manufacturer>Hennessy</Manufacturer>
-		<MPN>55700-53</MPN>
-		<Description>Το Hennessy V.S. "Very Special" αποτελεί σημείο αναφοράς στον χώρο του κονιάκ παγκοσμίως. Αποτελείται από 40 αποστάγματα, που προέρχονται από τις παλαιότερες περιοχές του Κονιάκ και χάρη στη μοναδική τέχνη των Master Blender του Hennessy, παραμένει ίδιο από το 1865, χρονιά κατά την οποία δημιουργήθηκε από τον Maurice Hennessy. Τα αρώματα του διακρίνονται από τόνους δρυός, διακριτικές νότες φουντουκιού, τη γλυκύτητα κόκκινων φρούτων και μια υποψία βανίλιας που ολοκληρώνει την εμπειρία.</Description>
 		<Quantity>0</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
@@ -6307,22 +6214,6 @@ H ρετρό συσκευασία του, απομίμηση μιας φιάλη
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
-		<SKU>60111</SKU>
-		<EAN>5010123703509</EAN>
-		<Name>Colgate Παιδική Οδοντόβουρτσα Μπλε Τίγρης για 2+ χρονών </Name>
-		<URL>https://www.skroutz.gr/s/26684080/Colgate-Paidiki-Odontovourtsa-Mple-Tigris-gia-2-chronon.html</URL>
-		<Image>https://a.scdn.gr/images/sku_images/111870/111870147/xlarge_20250523165356_2034d8b7.jpeg</Image>
-		<Price>0.8635680584490741</Price>
-		<Category>Οδοντόβουρτσες Απλές</Category>
-		<Manufacturer>COLGATE</Manufacturer>
-		<MPN>60111-01</MPN>
-		<Description>Χειροκίνητη παιδική οδοντόβουρτσα έξτρα μαλακή για τον καθαρισμό των δοντιών και την διατήρηση των ούλων σε υγιή κατάσταση.
-
-Kατάλληλη για ηλικίες 24 μηνών και άνω.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
 		<SKU>602100101</SKU>
 		<EAN>5206753042013</EAN>
 		<Name>Viosarp Οδοντικό Νήμα με Λαβή 50τμχ DF50F</Name>
@@ -6449,20 +6340,6 @@ Kατάλληλη για ηλικίες 24 μηνών και άνω.</Descriptio
 		<MPN>1041</MPN>
 		<Description>Σερβιέτες με μακρύ μήκος, φτερά και σύστημα προστασίας Flex &amp; Fit που προσφέρει απαλότητα, ευελιξία και έως 100% προστασία από διαρροές. Μέγεθος 3 κατάλληλο για τις ημέρες με ελαφριά, μέτρια και έντονη ροή και για εσώρουχα M, L, XL+.</Description>
 		<Quantity>643</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>61061</SKU>
-		<EAN>3574660240009</EAN>
-		<Name>O.B. Ταμπόν ProComfort Curved Grooves για Κανονική Ροή 16τμχ</Name>
-		<URL>https://www.skroutz.gr/s/7653646/O-B-Tampon-ProComfort-Curved-Grooves-gia-Kanoniki-Roi-16tmch.html</URL>
-		<Image>https://d.scdn.gr/images/sku_main_images/007653/7653646/20220414142450_o_b_procomfort_curved_grooves_silktouch_cover_gia_kanoniki_roi_16tmch.jpeg</Image>
-		<Price>2.499782945238096</Price>
-		<Category>Ταμπόν</Category>
-		<Manufacturer>O.B.</Manufacturer>
-		<MPN>1244</MPN>
-		<Description>Ταμπόν με σπειροειδή αυλάκια είναι σχεδιασμένα ώστε να οδηγούν το υγρό αποτελεσματικά και με ασφάλεια στο εσωτερικό του ταμπόν για αξιόπιστη προστασία.</Description>
-		<Quantity>0</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -7243,60 +7120,6 @@ H απορροφητικότητα εξασφαλίζεται από τη νέα
 Διατηρείστε τη σακούλα απορριμάτων μακριά από παιδιά. Μην απορρίπτετε τη χρησιμοποιημένη πάνα στην τουαλέτα, στην ύπαιθρο, στις παραλίες ή οπουδήποτε αλλού στο περιβάλλον.
 </Description>
 		<Quantity>31</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>61106</SKU>
-		<EAN>5201263826108</EAN>
-		<Name>Babylino Sensitive Chamomile Value Pack No6 (13-18kg) 38pcs  </Name>
-		<URL>https://www.skroutz.gr/s/57735006/Babylino-Panes-me-Aytokollito-Sensitive-Chamomille-No-6-gia-13-18kg-38tmch.html</URL>
-		<Image>https://d.scdn.gr/images/sku_main_images/057735/57735006/xlarge_20241203100447_babylino_panes_me_aytokollito_sensitive_chamomille_no_6_gia_13_18kg_38tmch.jpeg</Image>
-		<Price>10.26391510714286</Price>
-		<Category>Πάνες</Category>
-		<Manufacturer>BABYLINO</Manufacturer>
-		<MPN>1047</MPN>
-		<Description>Οι βρεφικές πάνες Babylino Sensitive, χάρη στην ενισχυμένη απορροφητικότητά τους και τα πλαϊνά φράγματα ασφαλείας, προστατεύουν από ανεπιθύμητες διαρροές και προσφέρουν στο μωράκι σας τη στεγνότητα που ζητάτε από μία πάνα.
-Βραβείο Ασφαλείας από την Ευρωπαϊκή Επιτροπή
-
-Οι μόνες βρεφικές πάνες με Βραβείο Ασφάλειας Προϊόντος από την Ευρωπαϊκή Επιτροπή και οι 1ες στην Ευρώπη που πιστοποιήθηκαν με τη διεθνή πιστοποίηση Oeko-Tex® Standard 100 για την απουσία πάνω από 200 βλαβερών ουσιών. Οι Babylino Sensitive Cotton Soft έχουν ελεγχθεί με βάση τα αυστηρότερα κριτήρια, που αντιστοιχούν σε προϊόντα που προορίζονται για βρέφη 0-3 ετών.
-Δερματολογικά Ελεγμένες
-
-Κλινικά ελεγμένες με άριστα αποτελέσματα, μετά από έλεγχο 4 εβδομάδων σε βρέφη υπό την επίβλεψη δερματολόγων και παιδιάτρων στο Δερματολογικό εργαστήριο Dermatest (Γερμανία). Με ειδική τεχνολογία Comfi-Fit, που προσφέρει άνεση σε κάθε κίνηση του μωρού και άριστη εφαρμογή στο σώμα.
-Τεχνολογία Dry Matrix
-
-H απορροφητικότητα εξασφαλίζεται από τη νέα τεχνολογία Dry Matrix που έχει ενσωματωθεί στον πυρήνα των Babylino Sensitive. Πρόκειται για ένα πλέγμα φυτικών ινών, που συγκρατεί την υγρασία σταθερή στο εσωτερικό.
-
-    Δεν περιέχουν λάτεξ, λοσιόν, παραβένες, ΕU 26 αλλεργιογόνα.
-    Συνιστώνται από την Ελληνική Εταιρία Παιδιατρικής Δερματολογίας.
-
-Οδηγίες χρήσης
-
-Οδηγίες Χρήσης Πάνας Μωρού:
-
-    Βήμα 1: Ανοίξτε μια νέα καθαρή πάνα και τοποθετήστε το μωρό σας απαλά πάνω της, καλύπτοντας με το σώμα του/της το πίσω μισό της βρεφικής πάνας.
-    Βήμα 2: Τεντώστε καλά το μπροστινό μισό της πάνας και εφαρμόστε έτσι ώστε να αγκαλιάσετε την κοιλιά του μωρού σας.
-    Βήμα 3: Κλείστε την πάνα στερεώνοντας τις ταινίες τοποθέτησης στο μπροστά επάνω μέρος της.
-    Βήμα 4: Ρυθμίστε τα ελαστικά γύρω από τα ποδαράκια του μωρού για καλύτερη εφαρμογή και προστασία από διαρροές. Η πάνα πρέπει να αγκαλιάζει το μωρό απαλά ώστε να προστατεύεται χωρίς να είναι πολύ σφιχτή.
-
-Ειδικές προειδοποιήσεις και προφυλάξεις
-
-Προϊόν μίας χρήσης. Μην επαναχρησιμοποιείτε.
-
-Μην απορρίπτετε στην τουαλέτα. Διατηρείτε τη συσκευασία σε μέρος σκιερό και δροσερό.
-
-Αποφύγετε την υπερβολική χρήση βρεφικών καλλυντικών με ελαιώδη σύσταση, καθώς ενδέχεται να προκαλέσουν διαχωρισμό των στρωμάτων της πάνας.
-
-Πνιγμός μπορεί να επέλθει από οτιδήποτε βάλουν στο στόμα τους τα παιδιά. Για να αποφύγετε τον κίνδυνο πνιγμού, μην επιτρέπετε στο παιδί να σκίσει την πάνα. Πετάξτε μακριά κάθε σκισμένη πάνα.
-
-Όπως τα περισσότερα είδη ένδυσης, έτσι και οι πάνες μιας χρήσεως μπορεί να καούν αν εκτεθούν σε φλόγες. Να κρατάτε πάντα το παιδί σας μακριά από οποιαδήποτε πηγή φλόγας.
-
-Για την αποφυγή ασφυξίας, κρατήστε τις πλαστικές σακούλες μακριά από τα παιδιά.
-
-Μετά τη χρήση της πάνας, τοποθετείστε τη μέσα στον κάδο απορριμάτων ή μέσα σε αρωματική σακούλα και σε ειδικό κάδο, όσο παραμένει στο σπίτι, για τον έλεγχο των οσμών.
-
-Διατηρείστε τη σακούλα απορριμάτων μακριά από παιδιά. Μην απορρίπτετε τη χρησιμοποιημένη πάνα στην τουαλέτα, στην ύπαιθρο, στις παραλίες ή οπουδήποτε αλλού στο περιβάλλον.
-</Description>
-		<Quantity>0</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -8370,27 +8193,6 @@ Nail Art και λεπτομέρειες αισθητικής.
 		<Manufacturer>PAPOUTSANIS</Manufacturer>
 		<MPN>1016</MPN>
 		<Description>Σαπούνι της Papoutsanis με καθαριστική δράση που διασφαλίζει τη σωστή υγιεινή της επιδερμίδας.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>65531</SKU>
-		<EAN>8993560024529</EAN>
-		<Name>Dettol Original Soap 3 x 65gr</Name>
-		<URL>https://www.skroutz.gr/s/25426436/Dettol-Original-Soap-3-x-65gr.html</URL>
-		<Image>https://b.scdn.gr/images/sku_main_images/025426/25426436/xlarge_20201029090324_dettol_original_bar_soap_3_x_65gr.jpeg</Image>
-		<Price>0.98</Price>
-		<Category>Προϊόντα Καθαρισμού Σώματος</Category>
-		<Manufacturer>Dettol</Manufacturer>
-		<MPN>1016001</MPN>
-		<Description>Η Dettol προσφέρει ένα μπάρα σαπουνιού που είναι ιδανικό για καθημερινή χρήση. Το συγκεκριμένο σαπούνι είναι ικανό να καθαρίζει σε βάθος, αφήνοντας την επιδερμίδα φρέσκια και αναζωογονημένη. Ακολουθούν μερικά βασικά χαρακτηριστικά:
-
-    Το σαπούνι είναι σε μορφή μπάρας, εύκολο στη χρήση και ιδανικό για το μπάνιο.
-    Με συνολικό βάρος 195 γραμμαρίων, είναι πρακτικό και κατάλληλο για καθημερινή χρήση.
-    Κατάλληλο για όλους τους τύπους επιδερμίδας, προσφέρει ήπια φροντίδα και υγιεινή.
-    Σχεδιασμένο για χρήση στο σώμα, καθαρίζει και προστατεύει την επιδερμίδα.
-
-Ανακαλύψτε τη σύνθεση της Dettol που προσφέρει καθαριότητα και φροντίδα για την επιδερμίδα σας!</Description>
 		<Quantity>0</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
@@ -10765,21 +10567,6 @@ pH: Φιλικό προς το δέρμα
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
-		<SKU>71101</SKU>
-		<EAN>5201321034438</EAN>
-		<Name>ROL Classic Απορρυπαντικό Ρούχων σε Σκόνη για Πλύσιμο στο Χέρι 0.38kg</Name>
-		<URL>https://www.skroutz.gr/s/22447649/ROL-Classic-Aporrypantiko-Rouchon-se-Skoni-gia-Plysimo-sto-CHeri-0-38kg.html?product_id=204993993</URL>
-		<Image>https://cdn.mymarket.gr/images/styles/original/19_07_21/060a10ac-cb8c-46d6-99d4-1876be2f26ab_E1.jpg</Image>
-		<Price>0.89</Price>
-		<Category>Απορρυπαντικά Ρούχων</Category>
-		<Manufacturer>ROL</Manufacturer>
-		<MPN>0516</MPN>
-		<Weight>0.4 kg</Weight>
-		<Description>Η δυναμική και απόλυτα ισορροπημένη σύνθεσή του ROL Classic λευκαίνει και καθαρίζει τα ρούχα σε βάθος εξαφανίζοντας όλους τους λεκέδες, ακόμα και αυτούς που άλλα απορρυπαντικά δεν μπορούν να αντιμετωπίσουν, χωρίς να καταπονεί και να φθείρει τις ίνες των ρούχων. Το ROL Classic χαρίζει αξεπέραστη καθαριότητα και κάνει τα ρούχα αστραφτερά, όλο φρεσκάδα.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
 		<SKU>71102</SKU>
 		<EAN>5413149983069</EAN>
 		<Name>Tide Απορρυπαντικό σε Σκόνη για Πλύσιμο στο Χέρι Lenor Scent Touch για Μάλλινα Ρούχα 0.45kg</Name>
@@ -10837,51 +10624,6 @@ pH: Φιλικό προς το δέρμα
 		<Weight>2.5 kg</Weight>
 		<Description>Απορρυπαντικό πλυντηρίου ρούχων Omo σε σκόνη, με άρωμα λεβάντας. Προσφέρει καθαριότητα σε κάθε πλύση εισχωρώντας σε βάθος στις ίνες των ρούχων. Τα εμπλουτισμένα με αιθέρια έλαια αρώματα που περιέχει έχουν επιλεχτεί ειδικά για φρεσκάδα που διαρκεί όλη μέρα.</Description>
 		<Quantity>162</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>712320101</SKU>
-		<EAN>7615400818112</EAN>
-		<Name>Skip Professional Formula Active Clean Επαγγελματκό Υγρό Απορρυπαντικό Ρούχων 5Lt</Name>
-		<URL>https://eshop.diversey.com.gr/product/skip-pro-formula-active-clean-2x5l-101105086</URL>
-		<Image>https://www.tikitea.pf/upload/produits/photo/LESSIVE-LIQUIDE-SKIP-ACTIVE-CLEAN-5L-DVLLSKIP.jpg</Image>
-		<Additional_Image>https://www.ruralmaster.fr/cohade/65352-pdt_540/lessive-liquide-pro-active-clean-71-lavages-5l-skip.jpg https://www.ruralmaster.fr/cohade/65353-pdt_540/lessive-liquide-pro-active-clean-71-lavages-5l-skip.jpg</Additional_Image>
-		<Price>11.87424</Price>
-		<Category>Απορρυπαντικά Ρούχων</Category>
-		<Manufacturer>SKIP</Manufacturer>
-		<MPN>101105086</MPN>
-		<Description>Περιγραφή 
-
-Το Skip Active Clean αντιμετωπίζει τους δύσκολους λεκέδες ακόμη και σε χαμηλές θερμοκρασίες χάρη στα ένζυμα και στη δράση των οπτικών λαπριντικών που υπάρχουν στη σύνθεση του προϊόντος τα υφάσματα είναι πιο καθαρά και φωτεινά. Είναι ιδανικό για την απομάκρυνση ενζυμικών και σωματιδιακών λεκέδων.
-Πλεονεκτήματα 
-
-    Αφαιρεί σκληρούς λεκέδες ακόμη και σε χαμηλές θερμοκρασίες και σύντομο κύκλο πλύσης
-    Βιολογική δράση: περιέχει ένζυμα που είναι ιδιαίτερα αποτελεσματικά συστατικά στην αφαίρεση λεκέδων
-
-Οδηγίες χρήσης 
-
-    Μην υπερφορτώνετε το πλυντήριο ρούχων σας.
-    Ελέγχετε πάντα την ετικέτα φροντίδας του υφάσματος και ακολουθήστε τις οδηγίες πλύσης.
-    Ξεχωρίστε τον ιματισμό σας σε λευκό, ανοιχτόχρωμο και έγχρωμο.
-    Για μάλλινα και μεταξωτά ρούχα που πλένονται στο πλυντήριο, συνιστούμε να χρησιμοποιείτε ένα ειδικό προϊόν.
-    Ελέγχετε πάντα τη σταθερότητα του χρώματος πριν από την προεπεξεργασία των λεκέδων με καθαρό υγρό.
-    Μην το χρησιμοποιείτε σε μετάξι και μαλλί.
-    Ακολουθήστε τις συστάσεις δοσολογίας που αναγράφονται στη συσκευασία. </Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>712321</SKU>
-		<EAN>8720181012570</EAN>
-		<Name>Skip Core Clean Υγρό Απορρυπαντικό Ρούχων 85 Μεζούρες</Name>
-		<URL>https://www.skroutz.gr/s/34346801/Skip-Core-Clean-Ygro-Aporrypantiko-Rouchon-2x85-Mezoures.html</URL>
-		<Image>https://d.scdn.gr/images/sku_main_images/034346/34346801/20240321121419_skip_core_clean_ygro_aporrypantiko_rouchon_2x85_mezoures.jpeg</Image>
-		<Price>11.85</Price>
-		<Category>Απορρυπαντικά Ρούχων</Category>
-		<Manufacturer>SKIP</Manufacturer>
-		<MPN>1269</MPN>
-		<Description>Το Skip Active Clean αντιμετωπίζει τους δύσκολους λεκέδες από την πρώτη κιόλας πλύση, χαρίζοντας στα ρούχα σας καθαριότητα. Είναι ιδανικό και για χρωματιστά ρούχα καθώς δεν περιέχει λευκαντικούς παράγοντες στη σύνθεσή του. Κατάλληλο απορρυπαντικό για καθημερινούς λεκέδες καθώς διαλύεται πιο εύκολα στην πλύση διεισδύοντας γρηγορότερα στην καρδιά του λεκέ.</Description>
-		<Quantity>0</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -13438,20 +13180,6 @@ Barcode
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
-		<SKU>74941</SKU>
-		<EAN>8005831003512</EAN>
-		<Name>DEBELLO κόλλα για ποντίκια και έντομα σε σωληνάριο 135gr</Name>
-		<URL>https://www.skroutz.gr/s/55510528/Debello-Kolla-135gr-1120.html</URL>
-		<Image>https://www.sdstore.gr/wp-content/uploads/2023/10/%CE%9A%CE%9F%CE%9B%CE%9B%CE%91-%CE%A0%CE%9F%CE%9D%CE%A4%CE%99%CE%9A%CE%99%CE%A9%CE%9D-DEBELLO.jpg</Image>
-		<Price>2.00574185</Price>
-		<Category>Παγίδες Ζώων</Category>
-		<Manufacturer>DEBELLO</Manufacturer>
-		<MPN>1120</MPN>
-		<Description>Ένα αποτελεσματικό προϊόν για την αντιμετώπιση των τρωκτικών. Περιέχει ισχυρή κόλλα που εφαρμόζεται σε επιφάνειες όπως χαρτόνι ή ξύλο, δημιουργώντας παγίδες για ποντίκια και άλλα ανεπιθύμητα παράσιτα. Η κόλλα είναι άοσμη και μη τοξική, καθιστώντας την ασφαλή για χρήση σε εσωτερικούς χώρους. Είναι κατάλληλη για οικιακή, επαγγελματική ή γεωργική χρήση, εξασφαλίζοντας ότι τα τρωκτικά παραμένουν κολλημένα στην επιφάνεια μέχρι την απομάκρυνσή τους.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
 		<SKU>74941101</SKU>
 		<EAN>5206753004974</EAN>
 		<Name>Tibrats Μη δηλητηριώδης κόλλα για ποντίκια και έντομα σε σωληνάριο 135gr</Name>
@@ -15940,34 +15668,6 @@ VC2392-4
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
-		<SKU>76242</SKU>
-		<EAN>5202707007084</EAN>
-		<Name>Cyclops Fresco Δοχείο Φαγητού Πλαστικό Τετράγωνο Βεραμάν Κατάλληλο για Φούρνο Μικροκυμάτων 2100ml</Name>
-		<URL>https://www.skroutz.gr/s/56507267/Cyclops-Fresco-Docheio-Fagitou-Plastiko-Prasino-Katallilo-gia-Fourno-Mikrokymaton-2100ml-1431.html</URL>
-		<Image>https://c.scdn.gr/images/sku_main_images/040127/40127542/fixedratio_20221223125718_cyclops_fresco_docheio_fagitou_plastiko_veraman_katallilo_gia_fourno_mikrokymaton_3100ml_8300993780003.jpeg</Image>
-		<Price>1.419377904</Price>
-		<Category>Δοχεία Φαγητού</Category>
-		<Manufacturer>ΚΥΚΛΩΨ</Manufacturer>
-		<MPN>1431</MPN>
-		<Description>Το δοχείο φαγητού της εταιρείας Cyclops είναι κατασκευασμένο από πλαστικό, ένα υλικό που το κάνει ελαφρύ και πρακτικό.Χωρητικότητα: 2100mlΚατάλληλο για ΜικροκύματαΜήκος: 26.5cmΠλάτος: 18.5cm</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>763031</SKU>
-		<EAN>5202707995794</EAN>
-		<Name>Cyclops Μπωλ Στρογγυλό Πλαστικό 16,5Ø×7,8cm 1LT Ροζ</Name>
-		<URL>https://www.skroutz.gr/s/29904362/Cyclops-Mpol-Servirismatos-Strogylo-Plastiko-Roz-me-Diametro-16-5ek-18157.html</URL>
-		<Image>https://d.scdn.gr/images/sku_main_images/029904/29904362/fixedratio_20220512141633_cyclops_salatiera_plastiki_roz_16_5x16_5x7_8cm_003301591.jpeg</Image>
-		<Price>0.67589424</Price>
-		<Category>Μπωλ Σερβιρίσματος</Category>
-		<Manufacturer>ΚΥΚΛΩΨ</Manufacturer>
-		<MPN>1441</MPN>
-		<Description>Μπωλ σερβιρίσματος σε στρογγυλό σχήμα της εταιρείας Cyclops, κατάλληλο για να σερβίρετε ορεκτικά, σνάκ, φρούτα και γλυκά. Είναι πλαστικό και αποτελεί μία πιο οικονομική λύση σε σχέση με τα υπόλοιπα υλικά. Είναι εύκολο στο πλύσιμο, χωρίς να έχει υψηλές απαιτήσεις καθαρισμού. Φυσικά το μεγάλο πλεονέκτημα του πλαστικού είναι η υψηλή αντοχή του στον χρόνο και τις φθορές.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
 		<SKU>763051</SKU>
 		<EAN>promitheas-5202707001679</EAN>
 		<Name>Cyclops Μπωλ Στρογγυλό Πλαστικό 23,4Ø×11,3cm 3LT Ροζ</Name>
@@ -16007,20 +15707,6 @@ VC2392-4
 		<MPN>1450</MPN>
 		<Description>Σαλατιέρα της εταιρείας Cyclops σε μπλε χρώμα, ιδανική λύση για το καθημερινό σας τραπέζι χάρη στο ελαφρύ και ανθεκτικό υλικό της. Είναι εύκολο στο πλύσιμο, χωρίς να έχει υψηλές απαιτήσεις καθαρισμού. Φυσικά το μεγάλο πλεονέκτημα του πλαστικού είναι η υψηλή αντοχή του στον χρόνο και τις φθορές.Μήκος: 27.5cmΠλάτος: 27.5cmΎψος: 13.1cm</Description>
 		<Quantity>10</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>763211</SKU>
-		<EAN>5202707002218</EAN>
-		<Name>Cyclops Ποτήρι από Πλαστικό σε Ροζ Χρώμα 380ml</Name>
-		<URL>https://www.skroutz.gr/s/53885366/Cyclops-Potiri-Pisinas-380ml-gia-nero-apo-PC-Plastiko-003301674.html</URL>
-		<Image>https://a.scdn.gr/images/sku_main_images/052375/52375797/fixedratio_20240415144529_cyclops_potiri_apo_plastiko_se_roz_chroma_380ml_003301671.jpeg</Image>
-		<Price>0.73221876</Price>
-		<Category>Ποτήρια</Category>
-		<Manufacturer>ΚΥΚΛΩΨ</Manufacturer>
-		<MPN>1457</MPN>
-		<Description>• Είναι πλαστικό και αποτελεί μία πιο οικονομική λύση σε σχέση με τα υπόλοιπα υλικά. Είναι εύκολο στο πλύσιμο, χωρίς να έχει υψηλές απαιτήσεις καθαρισμού. Φυσικά το μεγάλο πλεονέκτημα του πλαστικού είναι η υψηλή αντοχή του στον χρόνο και τις φθορές.Χωρητικότητα: 380mlΧρώμα: Ροζ</Description>
-		<Quantity>0</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -32530,20 +32216,6 @@ crate και κλουβί μεταφοράς,
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
-		<SKU>781022</SKU>
-		<EAN>5206970002050</EAN>
-		<Name>Ποτήρι μιας Χρήσης Γκοφρέ (Ripple) Χάρτινο Διπλότοιχο Μαύρο 8oz/240ml 25τμχ</Name>
-		<URL>https://www.skroutz.gr/s/46226140/8oz-Potiri-mias-CHrisis-Mayro-0530016.html</URL>
-		<Image>https://d.scdn.gr/images/sku_main_images/024233/24233126/xlarge_20200731135446_potiri_chartino_ripple_q530016_mayro_235ml_25tmch.jpeg</Image>
-		<Price>1.26203077</Price>
-		<Category>Ποτήρια μιας Χρήσης</Category>
-		<Manufacturer>ΘΑΛΑΣΣΙΝΟΣ</Manufacturer>
-		<MPN>0782</MPN>
-		<Description>Χάρτινο ποτήρι μιας χρήσης κατάλληλο για όλους τους χώρους εστίασης, με χωρητικότητα 240ml. Διαθέτει διπλή επένδυση χαρτιού, με αποτέλεσμα να κρατάει το ρόφημα ζεστό χωρίς να μεταφέρεται η υψηλή θερμοκρασία στα χέρια. Διατίθενται σε μαύρο χρώμα και σε συσκευασία των 25 τεμαχίων.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
 		<SKU>78111</SKU>
 		<EAN>3800206611195</EAN>
 		<Name>Ποτήρι Πλαστικό 504 μιας Χρήσης Διάφανο 300ml 50τμχ</Name>
@@ -32717,30 +32389,6 @@ crate και κλουβί μεταφοράς,
 60 mm        Filling depth
 1000 cm3       Capacity</Description>
 		<Quantity>2</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>785301500</SKU>
-		<EAN>5202054462291</EAN>
-		<Name>Θαλασσινός Βαρέως Τύπου Πλαστικό Σκεύος μιας Χρήσης PET με Ενσωματωμένο Καπάκι και Χωρητικότητα 1500ml Διάφανο 100τμχ ΕΜ6229</Name>
-		<URL>https://www.thalassinos.com.gr/%CF%83%CE%BA%CE%B5%CF%8D%CE%B7-%CE%B4%CE%B9%CE%B1%CF%86%CE%B1%CE%BD%CE%AE-%CF%80%CE%BB%CE%B1%CF%83%CF%84%CE%B9%CE%BA%CE%AC-and-%CE%BC%CE%B9%CE%BA%CF%81%CE%BF%CE%BA%CF%85%CE%BC%CE%AC%CF%84%CF%89%CE%BD/pet-1500.html</URL>
-		<Image>https://www.thalassinos.com.gr/image/cache/data/products/EM.6229-1-1100x1100.jpg</Image>
-		<Additional_Image>https://www.thalassinos.com.gr/image/cache/data/products/EM.6229-2-1100x1100.jpg</Additional_Image>
-		<Price>22.807785</Price>
-		<Category>Σκεύη Πλαστικά </Category>
-		<Manufacturer>ΘΑΛΑΣΣΙΝΟΣ</Manufacturer>
-		<MPN>ΕΜ6229</MPN>
-		<Description>Τα διαφανή κουμπωτά σκεύη από το οικολογικό υλικό ΡΕΤ, αποτελούν την ιδανική λύση για σαλάτες, φρούτα, γλυκά, αρτοποιήματα, τυριά, αλλαντικά, 
-ξηρούς καρπούς και πολλές άλλες χρήσεις ( -40ως+70oC), όπου απαιτείται ερμητικό κλείσιμο και εξαιρετική εμφάνιση. 
-
-
-Περιγραφή
-
-119 x 163 mm   Inside Top Dimensions
-103 x 148 mm   Outside Bottom Dimensions
-60 mm        Filling depth
-1000 cm3       Capacity</Description>
-		<Quantity>0</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -38161,64 +37809,6 @@ Barcode
 
 Η First Austria FA-5459-4 συνδυάζει τη μεγάλη χωρητικότητα με την ευκολία του ψηφιακού προγραμματισμού, αποτελώντας μια πρακτική επιλογή για όσους απολαμβάνουν καθημερινά τον καφέ φίλτρου.</Description>
 		<Quantity>30</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>7991852</SKU>
-		<EAN>5206684083154</EAN>
-		<Name>Gruppe CM4677E-GS Italiana Plus Μηχανή Espresso 1050W Πίεσης 20bar Κόκκινη</Name>
-		<URL>https://www.skroutz.gr/s/58110801/Gruppe-Italiana-Plus-Michani-Espresso-1050W-Piesis-20bar-Kokkini-CM4677E-GS.html</URL>
-		<Image>https://a.scdn.gr/images/sku_main_images/058110/58110801/xlarge_20250515175151_gruppe_italiana_plus_michani_espresso_1050w_piesis_20bar_kokkini.jpeg</Image>
-		<Price>89.23</Price>
-		<Category>Μηχανές Espresso</Category>
-		<Manufacturer>Gruppe</Manufacturer>
-		<MPN>CM4677E-GS</MPN>
-		<Description>Περιγραφή
-Με μια ματιά
-✓ 20 bar πίεση για επαγγελματικό αποτέλεσμα εκχύλισης
-
-✓ Semi-automatic coffee making για απόλυτο έλεγχο στη γεύση
-
-✓ Διπλό φίλτρο για επιλογή μονής ή διπλής δόσης
-
-✓ Αποσπώμενο δοχείο νερού 1,25 lt για άνεση και καθαριότητα
-
-✓ Rotating frothing wand για cappuccino ή ζεστό γάλα
-
-✓ Overheating protection για ασφαλή χρήση κάθε φορά
-
-✓ 1050W ισχύς για σταθερή και γρήγορη λειτουργία
-
-Αυθεντική Ιταλική Απόλαυση στο Σπίτι σου
-Η μηχανή Espresso Italiana Plus CM4677E-GS Red σου φέρνει τη μαγεία της ιταλικής καφετέριας στην κουζίνα σου. Με πίεση 20 bar, η εκχύλιση του καφέ γίνεται με απόλυτη ακρίβεια, αναδεικνύοντας το άρωμα και τη γεύση του χαρμανιού σου. Η ημιαυτόματη λειτουργία (Semi-automatic coffee making) σου επιτρέπει να έχεις τον πλήρη έλεγχο στην παρασκευή, προσφέροντάς σου το τέλειο φλιτζάνι κάθε φορά, όπως ακριβώς το θες.
-
-Ελευθερία Επιλογής για Μονή ή Διπλή Απόλαυση
-Χάρη στα 2 φίλτρα για μονή ή διπλή δόση αλεσμένου καφέ, προσαρμόζεις τον espresso σου στις ανάγκες της στιγμής. Είτε θες ένα γρήγορο καφεδάκι πριν φύγεις είτε δύο πλούσιες δόσεις για να τις μοιραστείς, η Italiana Plus σου δίνει την επιλογή χωρίς κόπο. Οι ανοξείδωτες βάσεις φίλτρων εξασφαλίζουν ανθεκτικότητα και σταθερό αποτέλεσμα εκχύλισης κάθε φορά.
-
-Design που Κλέβει την Παράσταση
-Το λαμπερό κόκκινο φινίρισμα της μηχανής προσθέτει χαρακτήρα και στυλ στον χώρο σου. Η αποσπώμενη διάφανη δεξαμενή νερού 1,25 lt δεν είναι μόνο πρακτική αλλά και κομψή, διευκολύνοντάς σε στο γέμισμα και τον καθαρισμό. Το compact μέγεθος της Italiana Plus την καθιστά ιδανική για κάθε κουζίνα, από minimal διαμερίσματα μέχρι μεγάλα οικογενειακά σπίτια.
-
-Απόλαυσε Τέλειο Cappuccino ή Ζεστό Γάλα
-Με το rotating frothing wand και το ρυθμιζόμενο σύστημα παρασκευής cappuccino ή hot milk, δημιουργείς πλούσιο, βελούδινο αφρό σε δευτερόλεπτα. Είτε προτιμάς έναν αφρό γάλακτος με “σώμα” για latte art είτε ένα απαλό ζεστό γάλα για ρόφημα, η Italiana Plus προσαρμόζεται στις προτιμήσεις σου με ευκολία και ακρίβεια.
-
-Ασφάλεια και Αξιοπιστία σε Κάθε Στιγμή
-Η προστασία κατά της υπερθέρμανσης (Overheating protection) φροντίζει για την ασφάλειά σου και τη μακροζωία της μηχανής. Η σταθερή ισχύς των 1050W εξασφαλίζει άμεση θέρμανση και σταθερή απόδοση, χωρίς απώλειες ενέργειας. Από την πρώτη μέχρι την τελευταία χρήση, η Italiana Plus διατηρεί σταθερή θερμοκρασία, εγγυώντας σου σταθερά ποιοτικό αποτέλεσμα.
-
-Η Άνεση που Θες στην Καθημερινότητά σου Η
-Η Italiana Plus δεν προσφέρει απλώς καφέ — προσφέρει εμπειρία. Το semi-automatic σύστημα επιτρέπει να χειρίζεσαι τη ροή, τη θερμοκρασία και τη δόση, δίνοντάς σου την αίσθηση επαγγελματία barista. Η εύκολη αποσυναρμολόγηση των εξαρτημάτων και η διάφανη δεξαμενή κάνουν τη συντήρηση παιχνιδάκι, ώστε να απολαμβάνεις καφέ χωρίς περιττή ταλαιπωρία.
-
-Τεχνολογία &amp; Παράδοση στο Ίδιο Φλιτζάνι
-Η Italiana Plus CM4677E-GS Red συνδυάζει παραδοσιακή ιταλική τεχνογνωσία με σύγχρονη τεχνολογία καφετιέρας. Κάθε της λειτουργία, από την πίεση των 20 bar μέχρι το ακροφύσιο αφρού, έχει σχεδιαστεί για να σου δώσει σταθερή ποιότητα και απόλαυση. Είναι η μηχανή που θα σου αλλάξει τον τρόπο που ζεις τον καφέ σου – κάθε πρωί, κάθε φορά.
-
-Γιατί να την επιλέξεις;
-20 bar πίεση για επαγγελματικό espresso στο σπίτι
-Semi-automatic σύστημα για απόλυτο έλεγχο
-Διπλό φίλτρο για μονή ή διπλή δόση
-Rotating frothing wand για cappuccino ή ζεστό γάλα
-Αποσπώμενο δοχείο νερού 1,25 lt
-Προστασία υπερθέρμανσης για ασφάλεια και διάρκεια ζωής
-1050W ισχύς για γρήγορη και σταθερή λειτουργία</Description>
-		<Quantity>0</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -44868,37 +44458,6 @@ microSD / TF 3.0
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
-		<SKU>799631111</SKU>
-		<EAN>6941876232673</EAN>
-		<Name>Ugreen Θήκη Αλουμινίου για Σκληρό Δίσκο M.2/NVME με σύνδεση Type-C (CM767) 35267</Name>
-		<URL>https://www.skroutz.gr/s/59264870/Ugreen-THiki-gia-Skliro-Disko-M-2-SATA-III-NVME-me-syndesi-Type-C-35267.html</URL>
-		<Image>https://c.scdn.gr/images/sku_main_images/059264/59264870/xlarge_20250318170051_ugreen_thiki_gia_skliro_disko_m_2_sata_iii_nvme_me_syndesi_type_c_35267.jpeg</Image>
-		<Additional_Image>https://c.scdn.gr/images/sku_images/108879/108879391/xlarge_20250402093954_23d06524.jpeg https://c.scdn.gr/images/sku_images/108879/108879390/xlarge_20250402093954_a1279856.jpeg https://b.scdn.gr/images/sku_images/108879/108879394/xlarge_20250402093955_c76c74e7.jpeg https://d.scdn.gr/images/sku_images/108879/108879395/xlarge_20250402093955_88ef5d34.jpeg https://c.scdn.gr/images/sku_images/108879/108879397/xlarge_20250402093955_84497869.jpeg https://a.scdn.gr/images/sku_images/108879/108879399/xlarge_20250402093955_d8e16ab8.jpeg</Additional_Image>
-		<Price>15.28</Price>
-		<Category>Διάφορες Θήκες</Category>
-		<Manufacturer>Ugreen</Manufacturer>
-		<MPN> (CM767) 35267</MPN>
-		<Description>Input: USB C 3.1 GEN 2 Female
-Output: M.2 M-KEY/M+B Key(NVME;PCIE 3.0 stand)
-USB-C 3.1 GEN2 speed up to 10Gbps, compatible with USB
-3.0&amp;2.0 &amp; 1.1
-Support four sizes (2230/2242/2260/2280) of M.2 (NVME)
-M-KEY solid state drives
-Up to 2TB
-Support UASP transfer protocol
-Short-Circuit protection
-Built-in ESD protection circuit,Resistant to 4KV static
-Support S.M.A.R.T detection function.
-Support TRIM function
-Tool-free installation
-USB C3.1 GEN2 cable to USB C 3.1 GEN2 Length: 50cm
-Compatible with Windows, Mac OS, Linux, Chrome OS, PS4,
-PS3, Xbox, router, OTG Phones
-Aluminum Case Better for heat dissipation </Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
 		<SKU>799631503</SKU>
 		<EAN>6957303803750</EAN>
 		<Name>Ugreen Θήκη Οργάνωσης και Μεταφοράς 24.5x17.5x5 cm σε Σκούρο Γκρι Χρώμα LP139-50147</Name>
@@ -46586,103 +46145,6 @@ VESA: από 100×100 έως 400×400 mm
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
-		<SKU>799750101</SKU>
-		<EAN>4977766831413</EAN>
-		<Name>Brother Ασπρόμαυρο Πολυμηχάνημα Laser με FAX, ADF, WiFi, USB, Ethernet και Mobile Print MFC-L2800DWRE1</Name>
-		<URL>https://www.skroutz.gr/s/48093663/Brother-Aspromayro-Polymichanima-Laser-me-WiFi-kai-Mobile-Print-MFC-L2800DWRE1.html</URL>
-		<Image>https://b.scdn.gr/images/sku_main_images/048093/48093663/xlarge_20240809141516_brother_mfc_l2800dw_aspromayro_polymichanima_laser_me_wifi_kai_mobile_print.jpeg</Image>
-		<Additional_Image>https://c.scdn.gr/images/sku_images/099772/99772314/xlarge_20240809141516_414796c7.jpeg https://d.scdn.gr/images/sku_images/099772/99772356/xlarge_20240809141517_ce959380.jpeg </Additional_Image>
-		<Price>219.43</Price>
-		<Category>Εκτυπωτές</Category>
-		<Manufacturer>Brother</Manufacturer>
-		<MPN>MFC-L2800DWRE1</MPN>
-		<Description>Πολυμηχάνημα MFC-L2800DW από την Brother, το οποίο διαθέτει αθόρυβη λειτουργία και συμπαγές μέγεθος, ιδανικό για το σπίτι και το μικρό γραφείο που χρειάζεται έναν πολυλειτουργικό εκτυπωτή. Παρέχει εκτυπώσεις επαγγελματικής ποιότητας, καθώς και ενσωματωμένη ασύρματη συνδεσιμότητα για εκτύπωση από κινητά τηλέφωνα και tablet.
-
-
-Επιδόσεις σχεδιασμένες για τα γραφεία του αύριο
-Σχεδιασμένο για να ρυθμίζεται και να είναι έτοιμο προς χρήση μέσα σε λίγα λεπτά. Το MFC-L2800DW, έχει γρήγορη ταχύτητα εκτύπωσης έως και 32 σελίδες ανά λεπτό και μεγάλο αυτόματο τροφοδότη εγγράφων 50 φύλλων, για αντιγραφή και σάρωση πολλών σελίδων.
-
-
-Φτιαγμένο να διαρκεί
-Κατασκευασμένο από στιβαρό και ανθεκτικό υλικό, σας παρέχει τη σιγουριά ότι το πολυμηχάνημα θα συνεχίσει να λειτουργεί.
-
-
-Μέγιστη σχέση ποιότητας-τιμής
-Διαθέτει πλήθος λειτουργιών εξοικονόμησης κόστους, όπως αυτόματη εκτύπωση 2 όψεων και κασέτες τόνερ υψηλής απόδοσης που μειώνουν το κόστος κάθε εργασίας εκτύπωσης.
-
-
-
-
-Συμβατά Αναλώσιμα
-TN-2510 Μαύρο Toner Εκτυπωτή Laser (1200 σελίδες)
-
-TN-2510XL Μαύρο Toner Εκτυπωτή Laser (3000 σελίδες)
-
-Περιεχόμενα Συσκευασίας
-Καλώδιο παροχής ρεύματος
-Καλώδιο γραμμής φαξ
-Δίσκος λογισμικού
-Αναλώσιμο
-Κάρτα εγγύησης
-Εγχειρίδιο χρήστη
-Οδηγός γρήγορης εγκατάστασης
-Οδηγός ασφάλειας προϊόντος</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>799750102</SKU>
-		<EAN> 4977766831321</EAN>
-		<Name>Brother Ασπρόμαυρο Πολυμηχάνημα Laser με FAX, WiFi, USB και Mobile Print DCP-L2620DW</Name>
-		<URL>https://www.skroutz.gr/s/46598416/Brother-Aspromayros-Ektypotis-Laser-me-WiFi-kai-Mobile-Print-HL-L2400DW.html</URL>
-		<Image>https://c.scdn.gr/images/sku_main_images/046598/46598416/xlarge_20240705155122_brother_hl_l2400dw_aspromayros_ektypotis_laser_me_wifi_kai_mobile_print.jpeg</Image>
-		<Additional_Image>https://d.scdn.gr/images/sku_images/098667/98667894/xlarge_20240705155123_4a062586.jpeg https://a.scdn.gr/images/sku_images/098667/98667889/xlarge_20240705155122_d38584b5.jpeg https://c.scdn.gr/images/sku_images/098667/98667890/xlarge_20240705155122_145258ab.jpeg https://d.scdn.gr/images/sku_images/098667/98667885/xlarge_20240705155122_b19dffc3.jpeg https://a.scdn.gr/images/sku_images/098667/98667893/xlarge_20240705155123_7217524c.jpeg https://a.scdn.gr/images/sku_images/098667/98667887/xlarge_20240705155122_0ccee061.jpeg</Additional_Image>
-		<Price>156.349736125</Price>
-		<Category>Εκτυπωτές</Category>
-		<Manufacturer>Brother</Manufacturer>
-		<MPN>DCP-L2620DW</MPN>
-		<Description>Ο εκτυπωτής Brother HL-L2400DW απευθύνεται σε χρήστες που χρησιμοποιούν διάφορα λειτουργικά συστήματα, όπως Windows, Mac και Linux. Είναι ιδανικός για όσους έχουν ανάγκη για εκτυπώσεις υψηλής ποιότητας και αξιόπιστη λειτουργία. Επίσης, παρέχει ενημερώσεις firmware και υποστήριξη για την εφαρμογή Brother iPrint&amp;Scan.
-
-Τεχνικά Χαρακτηριστικά
-Τύπος: Ασπρόμαυρος εκτυπωτής Laser
-Σύνδεση: Υποστηρίζει 2.4 GHz και 5 GHz Wi-Fi, USB
-Μνήμη: 64 MB εσωτερική μνήμη
-Εκτύπωση: Μέχρι 30 σελίδες ανά λεπτό. Διπλής όψης έως 15 σελίδες ανά λεπτό.
-Οθόνη: LCD κοντρόλ πάνελ με 1 γραμμή
-Μέγιστο μέγεθος χαρτιού: A4
-Κατανάλωση ενέργειας: Εκτύπωση: 470 W. Εκτύπωση σε λειτουργία αθόρυβης: 270 W. Κατάσταση αναμονής: 43 W. Κατάσταση αδράνειας: 3,8 W. Βαθιά κατάσταση αδράνειας: 0,6 W. Κλειστό: 0,08 W.
-Δυνατότητες: Υποστηρίζει εφαρμογή Brother Mobile Connect</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>799750103</SKU>
-		<EAN> 4977766831062</EAN>
-		<Name>Brother Ασπρόμαυρος Εκτυπωτής Laser με WiFi, USB και Mobile Print HL-L2400DW</Name>
-		<URL>https://www.skroutz.gr/s/46596956/Brother-Aspromayro-Polymichanima-Laser-DCP-L2620DW.html</URL>
-		<Image>https://d.scdn.gr/images/sku_main_images/046596/46596956/xlarge_20250619122541_brother_dcp_l2620dw_aspromayro_polymichanima_laser.jpeg</Image>
-		<Additional_Image>https://c.scdn.gr/images/sku_images/113022/113022460/xlarge_20250619122532_eb98dfd2.jpeg https://d.scdn.gr/images/sku_images/113022/113022524/xlarge_20250619122604_fd851a30.jpeg https://c.scdn.gr/images/sku_images/113022/113022590/xlarge_20250619122620_3e28451b.jpeg</Additional_Image>
-		<Price>131.99</Price>
-		<Category>Εκτυπωτές</Category>
-		<Manufacturer>Brother</Manufacturer>
-		<MPN>HL-L2400DW</MPN>
-		<Description>Περιγραφή
-Ο εκτυπωτής Brother DCP-L2620DW είναι ένας πολυλειτουργικός εκτυπωτής που απευθύνεται κυρίως σε μικρά γραφεία ή για οικιακή χρήση. Προσφέρει πολλές επιλογές σύνδεσης, επιτρέποντας στους χρήστες να εκτυπώνουν απευθείας από τα smartphones, τα tablets και τα laptops τους. 
-
-Είναι ιδανικός για την εκτύπωση φωτογραφιών υψηλής ανάλυσης και για οικογενειακά εργαστήρια δημιουργίας. Η συνοδευτική εφαρμογή Brother Print App έχει βελτιωθεί για να κάνει την καθημερινή εκτύπωση και τη συντήρηση πολύ πιο απρόσκοπτη.
-
-Εκτύπωση μεγαλύτερης διάρκειας
-Ο DCP-L2620DW συμβάλλει στη μείωση του κόστους εκτύπωσης με τη χρήση ξεχωριστής μονάδας τυμπάνου και τόνερ. Το κιβώτιο εισόδου τόνερ 700 σελίδων υποστηρίζει ανάγκες μεγαλύτερου όγκου εκτυπώσεων. Το τόνερ αλλάζει εύκολα και διατίθεται επίσης σε υψηλή απόδοση, δηλαδή έως και 3.000 σελίδες, μειώνοντας το κόστος ανά σελίδα και τη συχνότητα αντικατάστασης.
-
-Αμεσότητα
-Απλοποιήστε την ημέρα σας και τις εκτυπώσεις σας με την απλή ρύθμιση και τη σύνδεση WiFi 5GHz. Η εργασία με τον DCP-L2620DW είναι πανεύκολη χάρη στον εύκολο στην πλοήγηση πίνακα ελέγχου.
-
-Εκτύπωση από οπουδήποτε
-Με την εφαρμογή Brother Mobile Connect, μπορείτε να χρησιμοποιείτε τον εκτυπωτή Brother με ευκολία. Εκτυπώστε και σαρώστε έγγραφα, παραγγείλετε αυθεντικά αναλώσιμα Brother απευθείας από το smartphone σας. Μπορείτε επίσης να προσαρμόσετε συχνά χρησιμοποιούμενες λειτουργίες.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
 		<SKU>79980101</SKU>
 		<EAN>5201964092017</EAN>
 		<Name>Power On UPS Line-Interactive 750VA με 2 Schuko Πρίζες VLD-750 με οθόνη</Name>
@@ -46815,41 +46277,6 @@ TN-2510XL Μαύρο Toner Εκτυπωτή Laser (3000 σελίδες)
 Βασικές μαθηματικές λειτουργίες (προσθήκη, αφαίρεση, πολλαπλασιασμός, διαίρεση, τετραγωνική ρίζα, υπολογισμός ποσοστού)
 Βάρος: 285g</Description>
 		<Quantity>45</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>79999101</SKU>
-		<EAN>889698372145</EAN>
-		<Name>Funko Pop! Heroes: Batman The Animated Series - 1st Appearance 270 FNK72145</Name>
-		<URL>https://www.skroutz.gr/s/58349050/Funko-Pop-Heroes-Batman-The-Animated-Series-1st-Appearance-270.html</URL>
-		<Image>https://d.scdn.gr/images/sku_main_images/058349/58349050/fixedratio_20250120131953_funko_pop_heroes_batman_the_animated_series_1st_appearance_270.jpeg</Image>
-		<Price>9.99</Price>
-		<Category>Funko Pop!</Category>
-		<Manufacturer>Funko </Manufacturer>
-		<MPN>FNK72145</MPN>
-		<Description>Φιγούρα 1st Appearance της σειράς Pop! της Funko.
-• Υλικό: Βινύλιο
-• Ύψος: περίπου 10 εκ.
-• Κατάλληλο για ηλικίες 3</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>79999121</SKU>
-		<EAN>889698650434</EAN>
-		<Name>Funko Pop! Games: Pokemon - Pikachu Grumpy 598 FNK50434</Name>
-		<URL>https://www.skroutz.gr/s/37103861/Funko-Pop-Games-Pokemon-Pikachu-Grumpy-598.html</URL>
-		<Image>https://c.scdn.gr/images/sku_images/105290/105290729/fixedratio_20241211095759_ff539773.jpeg</Image>
-		<Price>9.99</Price>
-		<Category>Funko Pop!</Category>
-		<Manufacturer>Funko </Manufacturer>
-		<MPN>FNK50434</MPN>
-		<Description>Φιγούρα Pikachu της σειράς Pop! της Funko.
-
-    Υλικό: Βινύλιο
-    Ύψος: περίπου 10 εκ.
-    Κατάλληλο για ηλικίες 3+</Description>
-		<Quantity>0</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -47159,51 +46586,6 @@ Eίναι το ιδανικότερο για τη παρασκευή ολόλε�
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
-		<SKU>852012</SKU>
-		<EAN>5200127781799</EAN>
-		<Name>Arpa  Γλυκό Καλαμπόκι 340gr </Name>
-		<URL>https://www.skroutz.gr/s/59496622/Arpa-Kalampoki-340gr.html</URL>
-		<Image>https://c.scdn.gr/images/sku_main_images/059496/59496622/xlarge_20250328105044_arpa_kalampoki_340gr.jpeg</Image>
-		<Price>0.97</Price>
-		<Category>Τρόφιμα Μακράς Συντήρησης</Category>
-		<Manufacturer>Arpa</Manufacturer>
-		<MPN>ΤΡΟΦ-852012</MPN>
-		<Description>Περιγραφή
-Αυτό το καλαμπόκι της εταιρίας Arpa προσφέρει μοναδική γεύση και ευκολία, επιτρέποντάς σου να απολαμβάνεις το αγαπημένο σου έδεσμα οποιαδήποτε στιγμή της ημέρας. Είναι ιδανικό για σαλάτες, ενώ μπορείς να το χρησιμοποιήσεις και σε πιάτα stir fry με νουντλς, λαχανικά, κρέας ή θαλασσινά. Η συσκευασία των 340 γραμμαρίων είναι τέλεια για να το έχεις πάντα διαθέσιμο στην κουζίνα σου.</Description>
-		<Quantity>183</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>85211</SKU>
-		<EAN>5200128642068</EAN>
-		<Name>Frescon Μανιτάρια Κομμένα 400gr</Name>
-		<URL>https://www.skroutz.gr/s/34168959/Frescon-Manitaria-Kommena-400gr.html?product_id=204994082</URL>
-		<Image>https://a.scdn.gr/images/sku_main_images/034168/34168959/xlarge_20230418094926_frescon_manitaria_kommena_400gr.jpeg</Image>
-		<Price>1.25</Price>
-		<Category>Τρόφιμα Μακράς Συντήρησης</Category>
-		<Manufacturer>FRESCON</Manufacturer>
-		<MPN>0177</MPN>
-		<Weight>0.4 kg</Weight>
-		<Description>Τα μανιτάρια Frescon είναι συντηρημένα με τις πιο προηγμένες μεθόδους κονσερβοποίησης, ώστε να διατηρηθεί η ποιότητα και η γεύση της πρώτης ύλης, όσο πιο φρέσκια γίνεται και για όσο περισσότερο καιρό γίνεται.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>85223</SKU>
-		<EAN>8004030381681</EAN>
-		<Name>Rio Mare Τόνος Σε Ελαιόλαδο 2X160gr</Name>
-		<URL>https://www.skroutz.gr/s/22779522/Rio-Mare-Tonos-Se-Elaiolado-160gr-2tmch.html?product_id=204994086</URL>
-		<Image>https://a.scdn.gr/images/sku_main_images/022779/22779522/xlarge_20200413153858_rio_mare_tonos_se_elaiolado_160gr_2tmch.jpeg</Image>
-		<Price>5.156087295555555</Price>
-		<Category>Τρόφιμα Μακράς Συντήρησης</Category>
-		<Manufacturer>RIO MARE</Manufacturer>
-		<MPN>0927</MPN>
-		<Weight>0.3 kg</Weight>
-		<Description>Rio Mare τόνος σε ελαιόλαδο με το χαρακτηριστικό ροζ χρώμα του και τη συμπαγή υφή του. Ο τόνος κονσερβοποιείται με μοναδική προσθήκη το ελαιόλαδο και το θαλασσινό αλάτι. Ιδανικό για όλες τις συνταγές, από σαλάτες μέχρι κυρίως πιάτα.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
 		<SKU>85225</SKU>
 		<EAN>8004030750036</EAN>
 		<Name>Rio Mare Τονοσαλάτα με καλαμπόκι 2X160gr</Name>
@@ -47404,111 +46786,6 @@ Eίναι το ιδανικότερο για τη παρασκευή ολόλε�
 Συστατικά
 Πατάτες, αραβοσιτέλαιο, γεύση μπάρμπεκιου [ζάχαρη, αρωματικές ύλες (περιέχουν ΣΟΓΙΑ), φρυγανιά (περιέχει γλουτένη από ΣΙΤΑΡΙ), ενισχυτικό γεύσης (όξινο γλουταμινικό νάτριο), δεξτρόζη, πάπρικα σε σκόνη, κρεμμύδι σε σκόνη, ντομάτα σε σκόνη, σκόρδο σε σκόνη, ρυθμιστές οξύτητας (κιτρικό οξύ, μηλικό οξύ), φοινικέλαιο, χρωστικές (εκχύλισμα πάπρικας, εναμμώνιο θειώδες καραμελόχρωμα), αρτύματα καπνιστών τροφίμων], αλάτι.</Description>
 		<Quantity>79</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>880110301</SKU>
-		<EAN>5201024653684</EAN>
-		<Name>Doritos Nachos με Γεύση Τυρί 420gr</Name>
-		<URL>https://www.skroutz.gr/s/24027663/Doritos-Nachos-me-Geysi-Tyri-420gr.html</URL>
-		<Image>https://c.scdn.gr/images/sku_main_images/024027/24027663/xlarge_20210318173935_doritos_nacho_420gr.jpeg</Image>
-		<Additional_Image>https://youtu.be/1WG4Rhl5XAw</Additional_Image>
-		<Price>2.628797535</Price>
-		<Category>Πατατάκια</Category>
-		<Manufacturer>Doritos</Manufacturer>
-		<MPN>340058802</MPN>
-		<Description>Καλαμπόκι(68,7%), αραβοσιτέλαιο, γεύση τυριού[μαλτοδεξτρίνη, ορός ΓΑΛΑΚΤΟΣ σε σκόνη, ΣΙΤΑΛΕΥΡΟ, αλάτι, τυρί σε σκόνη από ΓΑΛΑ(0,7%), ντομάτα σε σκόνη, αρωματικές ύλες(περιέχουν ΓΑΛΑ), κρεμμύδι σε σκόνη, βούτυρο ΓΑΛΑΚΤΟΣ σε σκόνη, χλωριούχο κάλιο, ενισχυτικό γεύσης(όξινο γλουταμινικό νάτριο), σκόρδο σε σκόνη, πρωτεϊνη ΓΑΛΑΚΤΟΣ, δεξτρόζη, ρυθμιστές οξύτητας(γαλακτικό οξύ, κιτρικό οξύ), χρωστικές(εκχύλισμα πάπρικας, αννάτο, απλό καραμελόχρωμα), μπαχαρικά, ζάχαρη, αποβουτυρωμένο ΓΑΛΑ σε σκόνη].
-
-
-Κατασκευαστής
-Πατατάκια Doritos
-Χαρακτηριστικά
-Χαρακτηριστικά
-ΓεύσηΤυρί
-Πρόσθετα Χαρακτηριστικά
-ΦούρνουΌχι
-ΚυματιστάΌχι
-NachosΝαι
-ΠρωτεΐνηςΌχι
-ΚάνναβηςΌχι
-Ολικής ΆλεσηςΌχι
-Χωρίς ΑλάτιΌχι
-Διατροφικές Επιλογές
-Βιολογικό ΠροϊόνΌχι
-Χωρίς Προσθήκη ΖάχαρηςΌχι
-Χωρίς ΓλουτένηΌχι
-VeganΌχι
-Ποσότητα
-Βάρος420 gr
-Τεμάχια1 τμχ</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>880110402</SKU>
-		<EAN>5201024519621</EAN>
-		<Name>Tasty Crunchy Max 100gr 61665</Name>
-		<URL>https://www.skroutz.gr/s/64907242/tasty-garidakia-110gr.html</URL>
-		<Image>https://cdn.mymarket.gr/images/styles/original/23_01_25/6146fe72-dcd8-4e56-9abc-254e61edb022_E1.jpg</Image>
-		<Price>1.24259772</Price>
-		<Category>Γαριδάκια &amp; Ποπ Κορν</Category>
-		<Manufacturer>Tasty</Manufacturer>
-		<MPN>61665</MPN>
-		<Description>Τα Tasty Crunchy Max με γεύση τυρί 100gr προσφέρουν μια τραγανή και νόστιμη επιλογή σνακ. Διαθέτουν την χαρακτηριστική γεύση τυριού και είναι δημοφιλή στους καταναλωτές.
-
-Αυτή η συσκευασία έχει βάρος 100 γραμμάρια και είναι κατάλληλη ως σνακ για οποιαδήποτε στιγμή της ημέρας.
-
-Γεύση: τυρί
-Τραγανή υφή
-Ιδανικό για συνοδευτικό σε ποτά και διάφορες περιστάσεις</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>880110403</SKU>
-		<EAN>5201024010487</EAN>
-		<Name>Tasty Φουντούνια 100gr 54548</Name>
-		<URL>https://www.skroutz.gr/s/59011389/Tasty-Snacks-100gr-Fountounia-1-54548.html</URL>
-		<Image>https://c.scdn.gr/images/sku_main_images/059011/59011389/xlarge_20250304161657_tasty_snacks_100gr_fountounia_1_54548.jpeg</Image>
-		<Price>1.24259772</Price>
-		<Category>Γαριδάκια &amp; Ποπ Κορν</Category>
-		<Manufacturer>Tasty</Manufacturer>
-		<MPN>54548</MPN>
-		<Description>Τα φουντούνια της Tasty αποτελούν αγαπημένα σνακ απο καλαμπόκι με φυστίκι και φουντούκι για μικρούς και μεγάλους, για κάθε στιγμή της ημέρας.
-
-Συστατικά
-Αραβοσιτάλευρο(52%), φυστικόπαστα(42%), φοινικέλαιο, αλάτι, φουντουκόπαστα(0,9%). Πιθανόν να περιέχει ίχνη από άλλους ξηρούςκαρπούς. Οι αλλεργιογόνοι παράγοντες επισημαίνονται με έντονους χαρακτήρες.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>880110404</SKU>
-		<EAN>5201024010227</EAN>
-		<Name>Cheetos Δρακουλίνια 75gr 52923</Name>
-		<URL>https://www.skroutz.gr/s/58680821/Cheetos-Garidakia-Drakoulinia-Tyri-Ntomata-75gr-1-52923.html</URL>
-		<Image>https://c.scdn.gr/images/sku_main_images/058680/58680821/xlarge_20250207145027_cheetos_garidakia_drakoulinia_tyri_ntomata_75gr_1_52923.jpeg</Image>
-		<Price>1.24259772</Price>
-		<Category>Γαριδάκια &amp; Ποπ Κορν</Category>
-		<Manufacturer>Cheetos</Manufacturer>
-		<MPN>52923</MPN>
-		<Description>Τα διάσημα Δρακουλίνια των Cheetos είναι σνακ αραβοσίτου φτιαγμένο με καλαμπόκι, τυρί και ντομάτα, ψημένο στο φούρνο.
- Εμπνευστείτε και απολαύστε τα: σε γευστικό πρωινό, σε λαχταριστό κολατσιό, ως απολαυστικό βραδινό ή ως αρμυρό σνακ. Απολαύστε τα κάθε στιγμή της ημέρας: στο διάλειμμα, στο γήπεδο, στο δρόμο ή στο σπίτι παρέα με τους φίλους σας.
-</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>880110405</SKU>
-		<EAN>5201024010180</EAN>
-		<Name>Cheetos Γαριδάκια Lotto Τυρί 80gr 52924</Name>
-		<URL>https://www.skroutz.gr/s/58680822/Cheetos-Garidakia-Lotto-Tyri-80gr-1-52924.html</URL>
-		<Image>https://a.scdn.gr/images/sku_main_images/058680/58680822/xlarge_20250207145027_cheetos_garidakia_lotto_tyri_80gr_1_52924.jpeg</Image>
-		<Price>1.24259772</Price>
-		<Category>Γαριδάκια &amp; Ποπ Κορν</Category>
-		<Manufacturer>Cheetos</Manufacturer>
-		<MPN>52924</MPN>
-		<Description>Τα διάσημα Cheetos Lotto είναι σνακ καλαμποκιού με γεύση τυριού, ψημένα στο φούρνο.</Description>
-		<Quantity>0</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
