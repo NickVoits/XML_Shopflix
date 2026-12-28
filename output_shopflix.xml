@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <mywebstore>
-	<created_at>2026-12-28 16:05</created_at>
+	<created_at>2026-12-28 16:44</created_at>
 	<product>
 		<SKU>31023</SKU>
 		<EAN>5201261231843</EAN>
@@ -13,7 +13,7 @@
 		<MPN>0461</MPN>
 		<Weight>2 kg</Weight>
 		<Description>Η ελληνική μπύρα Άλφα είναι μια αυθεντική επιλογή που συνδυάζει παράδοση και ποιότητα. Με έναν ελαφρύ και δροσερό χαρακτήρα, η Άλφα προσφέρει μια μοναδική εμπειρία γεύσης. Το χρώμα της είναι κεχριμπαρένιο και διαφανές, ενώ η περιεκτικότητά της σε αλκοόλ  5%.</Description>
-		<Quantity>195</Quantity>
+		<Quantity>192</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -202,7 +202,7 @@
 		<MPN>0453</MPN>
 		<Weight>3 kg</Weight>
 		<Description>Η μπύρα lager της εταιρείας ΒΑΠ είναι μία μπύρα από βύνες κριθαριού και έχει ανοιχτό χρώμα. Η ζύμωση της πραγματοποιείται σε χαμηλές θερμοκρασίες και η μαγιά υφίσταται καθίζηση. Έχει γεμάτη γεύση.</Description>
-		<Quantity>544</Quantity>
+		<Quantity>541</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -307,7 +307,7 @@
 		<MPN>0307</MPN>
 		<Weight>2 kg</Weight>
 		<Description>Η Κλιάφα Βυσσινάδα είναι μια δροσιστική αναψυκτική από βύσσινα, με φρουτώδη γεύση και αρωματική νότα. Με τον πλούσιο και γλυκό χαρακτήρα των βύσσινων, αποτελεί μια δημοφιλή επιλογή για τους λάτρεις των φρούτων. Ιδανική για να απολαμβάνετε δροσιστικές στιγμές καθ' όλη τη διάρκεια της ημέρας.</Description>
-		<Quantity>115</Quantity>
+		<Quantity>114</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -814,102 +814,12 @@
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
-		<SKU>12071</SKU>
-		<EAN>5201005011724</EAN>
-		<Name>Amita Φυσικός Χυμός Πορτοκάλι 1000ml</Name>
-		<URL>https://www.skroutz.gr/s/22695361/Amita-CHymos-Portokali-1000ml.html</URL>
-		<Image>https://c.scdn.gr/images/sku_main_images/022695/22695361/20200407140110_amita_fysikos_chymos_portokali_1000ml.jpeg</Image>
-		<Price>2.788791975</Price>
-		<Category>Χυμοί</Category>
-		<Manufacturer>AMITA</Manufacturer>
-		<MPN>1137</MPN>
-		<Weight>1 kg</Weight>
-		<Description>Χυμός της εταιρείας Amita από πορτοκάλι το οποίο είναι ο κυριότερος εκπρόσωπος των εσπεριδοειδών και είναι από τα πιο αγαπητά φρούτα στις μεσογειακές χώρες. Είναι πλούσιο σε βιταμίνη C, ενώ χάρη στο φολικό οξύ που περιέχει, βοηθά στο να ξεκινάμε τη μέρα μας με καλή διάθεση. Προέρχεται από εκχύμωση φρέσκων φρούτων και έχει το χρώμα, το άρωμα και τη χαρακτηριστική γεύση των χυμών των φρούτων από τα οποία προέρχεται. Το συγκεκριμένο είδος χυμού αποτελεί την ιδανική επιλογή για να αντικαταστήσει τον φρεσκοστυμμένο φυσικό χυμό, αφού η διαδικασία του στυψίματος δεν είναι πάντα εύκολη. Μπορείτε να τον καταναλώσετε οποιαδήποτε στιγμή της μέρας και θα συμβάλλει στην πρόληψη των πολύτιμων συστατικών που χρειάζεται το σώμα, ενώ παράλληλα παρέχει σωστή ενυδάτωση.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>12072</SKU>
-		<EAN>5201005011687</EAN>
-		<Name>AMITA ΦΡΟΥΤΟΠΟΤΟ ΡΟΔΑΚΙΝΟ  1 Lit</Name>
-		<URL>https://www.skroutz.gr/s/22686699/Amita-Froutopoto-Rodakino-1000ml.html</URL>
-		<Image>https://c.scdn.gr/images/sku_main_images/022686/22686699/20200407100926_amita_rodakino_1000ml.jpeg</Image>
-		<Price>2.1315684375</Price>
-		<Category>Χυμοί</Category>
-		<Manufacturer>AMITA</Manufacturer>
-		<MPN>1138</MPN>
-		<Weight>1 kg</Weight>
-		<Description>Φρουτοποτό Amita με γεύση ροδάκινο σε ειδική συσκευασία Tetra Pak, χωρίς συντηρητικά.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>12073</SKU>
-		<EAN>5201005174153</EAN>
-		<Name>AMITA ΦΡΟΥΤΟΠΟΤΟ ΠΟΡΤΟΚΑΛΙ-ΜΗΛΟ-ΒΕΡΥΚΟΚΟ  1 Lit</Name>
-		<URL>https://www.skroutz.gr/s/22695083/Amita-Froutopoto-Portokali-Milo-Verikoko-1000ml.html</URL>
-		<Image>https://c.scdn.gr/images/sku_main_images/022695/22695083/20220216104137_amita_froutopoto_portokali_milo_verikoko_1000ml.jpeg</Image>
-		<Price>1.49958556875</Price>
-		<Category>Χυμοί</Category>
-		<Manufacturer>AMITA</Manufacturer>
-		<MPN>1139</MPN>
-		<Weight>1 kg</Weight>
-		<Description>Φρουτοποτό Amita με γεύση πορτοκάλι, βερίκοκο και μήλο σε ειδική συσκευασία Tetra Pak, χωρίς συντηρητικά.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>12074</SKU>
-		<EAN>5201005001480</EAN>
-		<Name>AMITA ΦΡΟΥΤΟΠΟΤΟ ΜΠΑΝΑΝΑ  1 Lit</Name>
-		<URL>https://www.skroutz.gr/s/22687506/Amita-Froutopoto-Mpanana-1000ml.html</URL>
-		<Image>https://b.scdn.gr/images/sku_main_images/022687/22687506/20201118105909_amita_froutopoto_mpanana_1000ml.jpeg</Image>
-		<Price>2.1315684375</Price>
-		<Category>Χυμοί</Category>
-		<Manufacturer>AMITA</Manufacturer>
-		<MPN>1140</MPN>
-		<Weight>1 kg</Weight>
-		<Description>Φρουτοποτό Amita με γεύση μπανάνα σε ειδική συσκευασία Tetra Pak, χωρίς συντηρητικά.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>12075</SKU>
-		<EAN>5201005004443</EAN>
-		<Name>AMITA ΦΥΣΙΚΟΣ ΧΥΜΟΣ MOTION  1 Lit</Name>
-		<URL>https://www.skroutz.gr/s/50299686/Amita-Amita-Fysikos-CHymos-Motion-1lt.html</URL>
-		<Image>https://a.scdn.gr/images/sku_main_images/050299/50299686/20240206221332_amita_amita_fysikos_chymos_motion_1lt.jpeg</Image>
-		<Price>2.788791975</Price>
-		<Category>Χυμοί</Category>
-		<Manufacturer>AMITA</Manufacturer>
-		<MPN>1141</MPN>
-		<Weight>1 kg</Weight>
-		<Description>Φρουτοποτό Amita με 9 φρούτα και 7 βιταμίνες με γεύση μήλου, πορτοκαλιού, ροδάκινου, σταφυλιού, ανανά, γκρέιπφρουτ, ακτινίδιου, πάσιον και μάγκο από συμπυκνωμένους χυμούς.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
-		<SKU>12078</SKU>
-		<EAN>5201005011465</EAN>
-		<Name>AMITA ΦΡΟΥΤΟΠΟΤΟ ΒΥΣΣΙΝΟ  1 Lit</Name>
-		<URL>https://www.skroutz.gr/s/22686889/Amita-Froutopoto-Vyssino-1000ml.html</URL>
-		<Image>https://b.scdn.gr/images/sku_main_images/022686/22686889/20220216104622_amita_froutopoto_vyssino_1000ml.jpeg</Image>
-		<Price>2.1315684375</Price>
-		<Category>Χυμοί</Category>
-		<Manufacturer>AMITA</Manufacturer>
-		<MPN>1142</MPN>
-		<Weight>1 kg</Weight>
-		<Description>Φρουτοποτό Amita με γεύση βύσσινο σε ειδική συσκευασία Tetra Pak, χωρίς συντηρητικά.</Description>
-		<Quantity>0</Quantity>
-		<Shipping_Lead_Time>0</Shipping_Lead_Time>
-	</product>
-	<product>
 		<SKU>13011</SKU>
 		<EAN>5201946910353</EAN>
 		<Name>Βίκος Cola με Ανθρακικό 6x1500ml</Name>
 		<URL>https://www.skroutz.gr/s/58952844/Vikos-Cola-me-Anthrakiko-se-Mpoukali-54575.html</URL>
 		<Image>https://c.scdn.gr/images/sku_main_images/058952/58952844/xlarge_20250227101311_vikos_cola_me_anthrakiko_54575.jpeg</Image>
-		<Price>8.64</Price>
+		<Price>8.85</Price>
 		<Category>Αναψυκτικά</Category>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
 		<MPN>60501</MPN>
@@ -924,7 +834,7 @@
 		<Name>Βίκος Cola Classic 6*1500ml  4+2 Δώρο</Name>
 		<URL>https://www.skroutz.gr/s/34499180/Vikos-Cola-me-Anthrakiko-se-Mpoukali-6x1500ml.html</URL>
 		<Image>https://a.scdn.gr/images/sku_main_images/034499/34499180/xlarge_20230619175310_vikos_mpoukali_cola_me_anthrakiko_6x1500ml.jpeg</Image>
-		<Price>7.49</Price>
+		<Price>7.88</Price>
 		<Category>Αναψυκτικά</Category>
 		<Manufacturer>Βίκος</Manufacturer>
 		<MPN>ΑΝ-13011</MPN>
@@ -968,7 +878,7 @@
 		<Name>Βίκος Μπουκάλι Cola με Ανθρακικό 6x330ml</Name>
 		<URL>https://www.skroutz.gr/s/24772940/Vikos-Mpoukali-Cola-me-Anthrakiko-6x330ml.html?product_id=204993884</URL>
 		<Image>https://kalavrytinos.gr/media/catalog/product/cache/b74c79dcd84bc1c7fd49e5b6b6d0ff1d/3/2/320687_low.jpg</Image>
-		<Price>3.012532992</Price>
+		<Price>2.88</Price>
 		<Category>Αναψυκτικά</Category>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
 		<MPN>0165</MPN>
@@ -983,7 +893,7 @@
 		<Name>Βίκος Zero Μπουκάλι Cola με Ανθρακικό Χωρίς Ζάχαρη 6x330ml</Name>
 		<URL>https://www.skroutz.gr/s/28750607/Vikos-Zero-Mpoukali-Cola-me-Anthrakiko-CHoris-Zachari-6x330ml.html</URL>
 		<Image>https://cdn.mymarket.gr/images/styles/original/10_11_21/d6cb4ba7-c695-4e99-9051-a9a507a5a77a_EB.jpg</Image>
-		<Price>3.012532992</Price>
+		<Price>2.88</Price>
 		<Category>Αναψυκτικά</Category>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
 		<MPN>0752</MPN>
@@ -998,7 +908,7 @@
 		<Name>Βίκος Stevia Μπουκάλι Cola με Ανθρακικό Χωρίς Ζάχαρη 6x330ml</Name>
 		<URL>https://www.skroutz.gr/s/24773397/Vikos-Stevia-Mpoukali-Cola-me-Anthrakiko-CHoris-Zachari-6x330ml.html</URL>
 		<Image>https://citydrinks.gr/wp-content/uploads/2022/04/BIKOS-COLA-STEVIA-51-6X330ML.jpg</Image>
-		<Price>3.012532992</Price>
+		<Price>2.88</Price>
 		<Category>Αναψυκτικά</Category>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
 		<MPN>0036</MPN>
@@ -1013,13 +923,13 @@
 		<Name>Βίκος Μπουκάλι Γκαζόζα με Ανθρακικό 6x330ml</Name>
 		<URL>https://www.skroutz.gr/s/24773066/Vikos-Mpoukali-Gazoza-me-Anthrakiko-6x330ml.html</URL>
 		<Image>https://cdn.mymarket.gr/images/styles/original/12_10_22/ca93b6a0-1c56-41cd-a5a2-a80d4f744aac_E1.jpg</Image>
-		<Price>3.012532992</Price>
+		<Price>2.88</Price>
 		<Category>Αναψυκτικά</Category>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
 		<MPN>0306</MPN>
 		<Weight>2 kg</Weight>
 		<Description>Με διακριτικές νότες φρέσκου λεμονιού στο άρωμα και τη γεύση της, φυσικό μεταλλικό νερό και προσθήκη φυσικού διοξειδίου πηγής, η Βίκος Γκαζόζα ξυπνά τις αισθήσεις. Γεύσου τη διαφορά, με την αποκλειστική συνταγή μας που δίνει μια νέα διάσταση στην κλασική γεύση της γκαζόζας.</Description>
-		<Quantity>599</Quantity>
+		<Quantity>596</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -1028,13 +938,13 @@
 		<Name>Βίκος Μπουκάλι Σόδα με Ανθρακικό 6x330ml</Name>
 		<URL>https://www.skroutz.gr/s/24772580/Vikos-Mpoukali-Soda-me-Anthrakiko-6x330ml.html</URL>
 		<Image>https://cdn.mymarket.gr/images/styles/original/12_10_22/98420063-9ed5-4ac7-877f-7d84d17610f2_E1.jpg</Image>
-		<Price>1.99831355136</Price>
+		<Price>1.91</Price>
 		<Category>Αναψυκτικά</Category>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
 		<MPN>0340</MPN>
 		<Weight>2 kg</Weight>
 		<Description>Ανακάλυψε την ανάλαφρη δροσιά του φυσικού μεταλλικού νερού με κάθε γουλιά της εκρηκτικής Βίκος Σόδας. Η σύνθεσή της εξασφαλίζει χωνευτικές ιδιότητες και μοναδική γεύση, χαρακτηριστικά που την καθιστούν ιδανική για αναζωογόνηση μετά τα γεύματα.</Description>
-		<Quantity>468</Quantity>
+		<Quantity>465</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -1043,7 +953,7 @@
 		<Name>Βίκος Μπουκάλι Πορτοκαλάδα με Ανθρακικό 6x330ml</Name>
 		<URL>https://www.skroutz.gr/s/24772949/Vikos-Mpoukali-Portokalada-me-Anthrakiko-6x330ml.html</URL>
 		<Image>https://littlemarket.gr/wp-content/uploads/2020/11/%CE%92%CE%99%CE%9A%CE%9F%CE%A3-51%CE%94%CF%8E%CF%81%CE%BF-%CE%A0%CE%9F%CE%A1%CE%A4%CE%9F%CE%9A%CE%91%CE%9B%CE%91%CE%94%CE%91.jpg</Image>
-		<Price>3.42424583424</Price>
+		<Price>3.27</Price>
 		<Category>Αναψυκτικά</Category>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
 		<MPN>0034</MPN>
@@ -1058,7 +968,7 @@
 		<Name>Βίκος Μπουκάλι Πορτοκαλάδα Χωρίς Ανθρακικό 6x330ml</Name>
 		<URL>https://www.skroutz.gr/s/32421369/Vikos-Mpoukali-Portokalada-CHoris-Anthrakiko-6x330ml.html</URL>
 		<Image>https://e-vk.gr/images/photos/vikos-portokalada-xwris-anthrakiko-36330-ml-51-238-yiez.jpg</Image>
-		<Price>3.42424583424</Price>
+		<Price>3.27</Price>
 		<Category>Αναψυκτικά</Category>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
 		<MPN>0699</MPN>
@@ -1073,7 +983,7 @@
 		<Name>Βίκος Stevia Μπουκάλι Πορτοκαλάδα με Ανθρακικό Χωρίς Ζάχαρη 6x330ml</Name>
 		<URL>https://www.skroutz.gr/s/24772953/Vikos-Stevia-Mpoukali-Portokalada-me-Anthrakiko-CHoris-Zachari-6x330ml.html</URL>
 		<Image>https://e-xpressdelivery.com/wp-content/uploads/2024/06/106029.jpg</Image>
-		<Price>3.42424583424</Price>
+		<Price>3.27</Price>
 		<Category>Αναψυκτικά</Category>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
 		<MPN>0299</MPN>
@@ -1088,7 +998,7 @@
 		<Name>Βίκος Μπουκάλι Λεμονάδα με Ανθρακικό 6x330ml</Name>
 		<URL>https://www.skroutz.gr/s/24773009/Vikos-Mpoukali-Lemonada-me-Anthrakiko-6x330ml.html</URL>
 		<Image>https://b.scdn.gr/images/sku_main_images/043960/43960064/20230710155211_vikos_lemonada_330ml_5_1_doro.jpeg</Image>
-		<Price>3.012532992</Price>
+		<Price>2.88</Price>
 		<Category>Αναψυκτικά</Category>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
 		<MPN>0312</MPN>
@@ -1103,7 +1013,7 @@
 		<Name>Βίκος Stevia Μπουκάλι Λεμονάδα με Ανθρακικό Χωρίς Ζάχαρη 6x330ml</Name>
 		<URL>https://www.skroutz.gr/s/24772968/Vikos-Stevia-Mpoukali-Lemonada-me-Anthrakiko-CHoris-Zachari-6x330ml.html</URL>
 		<Image>https://kosmosmarket.gr/wp-content/uploads/2023/07/%CE%92%CE%99%CE%9A%CE%9F%CE%A3-%CE%9B%CE%95%CE%9C%CE%9F%CE%9D%CE%91%CE%94%CE%91-stevia-330ml-51-%CE%94%CE%A9%CE%A1%CE%9F.jpg</Image>
-		<Price>3.012532992</Price>
+		<Price>2.88</Price>
 		<Category>Αναψυκτικά</Category>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
 		<MPN>0300</MPN>
@@ -1118,7 +1028,7 @@
 		<Name>Βίκος Μπουκάλι Βυσσινάδα με Ανθρακικό 6x330ml</Name>
 		<URL>https://www.skroutz.gr/s/30315115/Vikos-Mpoukali-Vyssinada-me-Anthrakiko-6x330ml.html</URL>
 		<Image>https://dj0m4io8o9yuz.cloudfront.net/storage/media/catalog/products/420/7/4200001807/bikos-byssinada-6x33051.jpg?id=1654007445</Image>
-		<Price>4.428423498240001</Price>
+		<Price>4.23</Price>
 		<Category>Αναψυκτικά</Category>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
 		<MPN>0476</MPN>
@@ -1133,7 +1043,7 @@
 		<Name>Βίκος Αναψυκτικό Pink Grapefruit με Ανθρακικό Μπουκάλι 6x330ml</Name>
 		<URL>https://www.skroutz.gr/s/37902414/Vikos-Anapsyktiko-Pink-Grapefruit-me-Anthrakiko-Mpoukali-6x330ml.html</URL>
 		<Image>https://www.kavakonstantakopoulos.gr/images/thumbs/0003586.jpeg</Image>
-		<Price>4.354668380160001</Price>
+		<Price>4.21</Price>
 		<Category>Αναψυκτικά</Category>
 		<Manufacturer>ΒΙΚΟΣ</Manufacturer>
 		<MPN>0137</MPN>
@@ -1325,7 +1235,7 @@ H κορυφαία μάρκα Tonic στη Ελλάδα, διακρίνεται 
 		<MPN>0977</MPN>
 		<Weight>0.2 kg</Weight>
 		<Description>Φυσικός χυμός πορτοκάλι από συμπυκνωμένο φυσικό χυμό πορτοκαλιού που περιέχει βιταμίνη C.</Description>
-		<Quantity>1074</Quantity>
+		<Quantity>1047</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -1400,7 +1310,7 @@ H κορυφαία μάρκα Tonic στη Ελλάδα, διακρίνεται 
 		<MPN>0000</MPN>
 		<Weight>0.2 kg</Weight>
 		<Description>Φυσικός χυμός βύσσινο από συμπυκνωμένο φυσικό χυμό βύσσινο.</Description>
-		<Quantity>1185</Quantity>
+		<Quantity>1131</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -1873,7 +1783,7 @@ pH = 7,6
 👉🏻Από την ομώνυμη πηγή που βρίσκεται σε υψόμετρο 650 μέτρων στη Τοπική Κοινότητα Ξινού Νερού του Δήμου Αμυνταίου, ένα φυσικό μεταλλικό νερό με μοναδικές ιδιότητες.
 ❇️Το Ξινό Νερό, είναι ένα φυσικό ανθρακούχο νερό. Αυτό σημαίνει ότι η περιεκτικότητα σε διοξείδιο του άνθρακα μέσα στην φιάλη, είναι η ίδια με εκείνη που προέρχεται από την πηγή, χωρίς επιπλέον προσθήκη.
 ✅Η χαμηλή περιεκτικότητα του Ξινού Νερού σε νάτριο το καθιστά ιδανικό για εκείνους που ακολουθούν δίαιτα φτωχή σε νάτριο.</Description>
-		<Quantity>454</Quantity>
+		<Quantity>442</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -3333,7 +3243,7 @@ pH: 3.45
 
 Γευστικό ταίριασμα: Σερβίρεται στους 8-10°C, συνοδεύοντας ευχάριστα πιάτα Μεσογειακής κουζίνας, ψάρια, θαλασσινά, ζυμαρικά και πράσινες σαλάτες.
 </Description>
-		<Quantity>24</Quantity>
+		<Quantity>25</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -3772,7 +3682,7 @@ pH: 3.45
 		<Manufacturer>ΤΥΡΝΑΒΟΥ</Manufacturer>
 		<MPN>101122003</MPN>
 		<Description>Ρόδοινος από Μοσχάτο με εκρηκτικά αρώματα τριαντάφυλλου και ρόδων, ευγενικό άγγιγμα των σακχάρων και ισορροπημένο στη γεύση με μακρύ τελείωμα που ολοκληρώνει το εκπληκτικό σύνολο.</Description>
-		<Quantity>23</Quantity>
+		<Quantity>24</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -3787,7 +3697,7 @@ pH: 3.45
 		<MPN>1159</MPN>
 		<Weight>0.8 kg</Weight>
 		<Description>Ρόδοινος από Μοσχάτο Αμβούργου με φωτεινό ροδί χρώμα, έντονα αρωματικός χαρακτήρας που ελευθερώνει μυρωδιές τριαντάφυλλου, ευγενική μύτη, πικάντικη γεύση και απαλή επίγευση.</Description>
-		<Quantity>29</Quantity>
+		<Quantity>31</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -14364,7 +14274,7 @@ Camping &amp; εξωτερικές δραστηριότητες
 		<Manufacturer>GOLD STAR</Manufacturer>
 		<MPN>0998</MPN>
 		<Description>Πλαστικά μανταλάκια μεγάλης αντοχής για να απλώσετε τα φρεσκοπλυμένα σας ρούχα.</Description>
-		<Quantity>322</Quantity>
+		<Quantity>308</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -14392,7 +14302,7 @@ Camping &amp; εξωτερικές δραστηριότητες
 		<Manufacturer>SIDIRELA</Manufacturer>
 		<MPN>E-2495</MPN>
 		<Description>Τεράστιο και ανθεκτικό μανταλάκι πολλαπλών χρήσεων. Για άπλωμα ογκωδών αντικειμένων, για την παραλία, κτλπ.</Description>
-		<Quantity>50</Quantity>
+		<Quantity>48</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -15219,7 +15129,7 @@ VC2861
 Κατασκευασμένο από ανοξείδωτο ατσάλι
 Για γενική χρήση στην κουζίνα
 Μήκος λεπίδας 12cm</Description>
-		<Quantity>148</Quantity>
+		<Quantity>147</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -26297,7 +26207,7 @@ Brand: SONGMICS
 		<Name>Sidirela Πατάκι Εισόδου από Κοκοφοίνικα Natura Μαίανδρος Καφέ 40x70εκ. E-1190</Name>
 		<URL>https://www.skroutz.gr/s/21094903/Sidirela-Pataki-Eisodou-apo-Kokofoinika-Natura-E-1190-Kafe-40x70ek.html</URL>
 		<Image>https://d.scdn.gr/images/sku_main_images/021094/21094903/fixedratio_20220510153416_sidi_home_pataki_eisodou_apo_kokofoinika_natura_e_1190_kafe_40x70cm.jpeg</Image>
-		<Price>10.5250039515</Price>
+		<Price>13.25</Price>
 		<Category>Πατάκια Εισόδου</Category>
 		<Manufacturer>SIDIRELA</Manufacturer>
 		<MPN>E-1190</MPN>
@@ -26317,7 +26227,7 @@ Brand: SONGMICS
 		<Name>Sidirela Πατάκι Εισόδου από Κοκοφοίνικα Natura Μαίανδρος Καφέ 55x90εκ. E-1227</Name>
 		<URL>https://www.skroutz.gr/s/21094876/Sidirela-Pataki-Eisodou-apo-Kokofoinika-Natura-E-1227-Maiandros-55x90ek.html</URL>
 		<Image>https://d.scdn.gr/images/sku_main_images/021094/21094876/fixedratio_20220510153416_sidi_home_pataki_eisodou_natura_e_1227_55x90cm.jpeg</Image>
-		<Price>19.811772144</Price>
+		<Price>24.15</Price>
 		<Category>Πατάκια Εισόδου</Category>
 		<Manufacturer>SIDIRELA</Manufacturer>
 		<MPN>E-1227</MPN>
@@ -26337,7 +26247,7 @@ Brand: SONGMICS
 		<Name>Sidirela Πατάκι Εισόδου από Κοκοφοίνικα Natura Μαίανδρος Καφέ 60x100εκ. E-1229</Name>
 		<URL>https://www.skroutz.gr/s/21094894/Sidirela-Pataki-Eisodou-apo-Kokofoinika-Natura-E-1229-Kafe-60x100ek.html</URL>
 		<Image>https://d.scdn.gr/images/sku_main_images/021094/21094876/fixedratio_20220510153416_sidi_home_pataki_eisodou_natura_e_1227_55x90cm.jpeg</Image>
-		<Price>24.76471518</Price>
+		<Price>28.73</Price>
 		<Category>Πατάκια Εισόδου</Category>
 		<Manufacturer>SIDIRELA</Manufacturer>
 		<MPN>E-1229</MPN>
@@ -34895,7 +34805,7 @@ Courier &amp; εταιρείες μεταφορών</Description>
 		<Manufacturer>THIREA</Manufacturer>
 		<MPN>1479</MPN>
 		<Description>Ύψος: 180 cm    Διάμετρος: 90 cm    Τύπος Φυλλώματος: PVC    Τοποθέτηση κλαδιών: Autobranch    Βάση: ΜεταλλικήΟι χρήστες που το έχουν αγοράσει το ξεχωρίζουν κυρίως γιατί είναι όπως φαίνεται στη φωτογραφία και αξίζει τα χρήματά του.</Description>
-		<Quantity>14</Quantity>
+		<Quantity>15</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -36980,7 +36890,7 @@ Barcode
 		<URL>https://www.skroutz.gr/s/61997558/esperanza-air-fryer-8lt-mayro.html</URL>
 		<Image>https://d.scdn.gr/images/sku_main_images/061997/61997558/xlarge_20250804114537_esperanza_air_fryer_8lt.jpeg</Image>
 		<Additional_Image>https://b2b.esperanza.pl/zdjecie-produktu/02/EKA005 https://b2b.esperanza.pl/zdjecie-produktu/03/EKA005 https://b2b.esperanza.pl/zdjecie-produktu/04/EKA005 https://b2b.esperanza.pl/zdjecie-produktu/05/EKA005</Additional_Image>
-		<Price>49.99</Price>
+		<Price>56.95</Price>
 		<Category>Air Fryers</Category>
 		<Manufacturer>Esperanza</Manufacturer>
 		<MPN>ΕΚΑ005</MPN>
@@ -37546,7 +37456,7 @@ Esperanza - Ατμομάγειρες Esperanza
 Τροφοδοσία: 230 V, 50 Hz
 Κατανάλωση ισχύος: 350 W
 Μήκος καλωδίου τροφοδοσίας: 55 cm</Description>
-		<Quantity>15</Quantity>
+		<Quantity>14</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
@@ -38878,7 +38788,7 @@ H θήκη είναι αφαιρούμενη, δίνοντας τη δυνατό
 		<URL>https://www.skroutz.gr/s/35661314/Eurolamp-Anemistiraki-CHeiros-USB-Epanafortizomeno-2200mAh-8W-Mayro-300-20521.html</URL>
 		<Image>https://a.scdn.gr/images/sku_main_images/035661/35661314/xlarge_20230704171058_eurolamp_f10_anemistiraki_cheiros_usb_epanafortizomeno_2200mah_me_power_bank_kai_fotismo_mayro.jpeg</Image>
 		<Additional_Image>https://a.scdn.gr/images/sku_images/091222/91222386/xlarge_20240307162402_0b6e3dd3.jpeg https://d.scdn.gr/images/sku_images/079120/79120131/xlarge_20230711133841_26c5b37f.jpeg https://www.eurolamp.gr/_next/image?url=https%3A%2F%2Feurolampecom.blob.core.windows.net%2Fcatalog%2F300-20521_2.jpg%3F0x8DD9DDDD040AB66&amp;w=750&amp;q=100</Additional_Image>
-		<Price>19.98</Price>
+		<Price>23.15</Price>
 		<Category>Ανεμιστήρες</Category>
 		<Manufacturer>Eurolamp</Manufacturer>
 		<MPN>300-20521</MPN>
@@ -38942,7 +38852,7 @@ Power Bank
 		<URL>https://www.skroutz.gr/s/35661366/Eurolamp-Anemistiraki-CHeiros-USB-Epanafortizomeno-1200mAh-5W-Prasino-300-20522.html</URL>
 		<Image>https://d.scdn.gr/images/sku_main_images/035661/35661366/xlarge_20220503132645_eurolamp_anemistiras_cheiros_epanafortizomenos_me_usb_kai_peristrofi_180_chaki.jpeg</Image>
 		<Additional_Image>https://a.scdn.gr/images/sku_images/079120/79120133/xlarge_20230711133841_02d164e4.jpeg https://c.scdn.gr/images/sku_images/080745/80745059/xlarge_20230731165125_19d1b1ec.jpeg</Additional_Image>
-		<Price>6.51</Price>
+		<Price>7.92</Price>
 		<Category>Ανεμιστήρες</Category>
 		<Manufacturer>Eurolamp</Manufacturer>
 		<MPN>300-20522</MPN>
@@ -38994,7 +38904,7 @@ Power Bank
 		<URL>https://www.skroutz.gr/s/41226119/Eurolamp-Anemistiraki-USB-Epanafortizomeno-2200mAh-9W-Leyko-300-20508.html</URL>
 		<Image>https://b.scdn.gr/images/sku_main_images/041226/41226119/xlarge_20230504104611_eurolamp_anemistiraki_usb_epanafortizomeno_2200mah_leyko.jpeg</Image>
 		<Additional_Image>https://c.scdn.gr/images/sku_images/111023/111023087/xlarge_20250507120533_ab118eb3.jpeg https://a.scdn.gr/images/sku_images/111023/111023089/xlarge_20250507120533_06247402.jpeg</Additional_Image>
-		<Price>13.43</Price>
+		<Price>15.77</Price>
 		<Category>Ανεμιστήρες</Category>
 		<Manufacturer>Eurolamp</Manufacturer>
 		<MPN>300-20508</MPN>
@@ -39054,7 +38964,7 @@ Power Bank
 		<Name>Eurolamp Επιτραπέζιος Ανεμιστήρας Κυκλοφορητής Αέρα 50W Φ24 με Τηλεχειριστήριο σε Λευκό &amp; Μαύρο Χρώμα 300-20501</Name>
 		<URL>https://www.skroutz.gr/s/28669360/Eurolamp-300-20501-Epitrapezios-Anemistiras-50W-Diametrou-20cm-me-Tilecheiristirio.html</URL>
 		<Image>https://d.scdn.gr/images/sku_main_images/028669/28669360/xlarge_20230606102922_eurolamp_300_20501_epitrapezios_anemistiras_50w_diametrou_20cm_me_tilecheiristirio.jpeg</Image>
-		<Price>41.89157656791001</Price>
+		<Price>41.89</Price>
 		<Category>Ανεμιστήρες</Category>
 		<Manufacturer>Eurolamp</Manufacturer>
 		<MPN>300-20501</MPN>
@@ -39137,7 +39047,7 @@ Power Bank
 		<URL>https://www.skroutz.gr/s/28225008/Eurolamp-300-21000-Anemistiras-Box-Fan-45W-Diametrou-30cm.html</URL>
 		<Image>https://c.scdn.gr/images/sku_main_images/028225/28225008/xlarge_20240408171140_eurolamp_300_21000_anemistiras_box_fan_45w_diametrou_30cm.jpeg</Image>
 		<Additional_Image>https://a.scdn.gr/images/sku_images/093051/93051313/xlarge_20240408171138_1330865a.jpeg https://c.scdn.gr/images/sku_images/093051/93051317/xlarge_20240408171139_10c43933.jpeg</Additional_Image>
-		<Price>17.31141153</Price>
+		<Price>22.26</Price>
 		<Category>Ανεμιστήρες</Category>
 		<Manufacturer>Eurolamp</Manufacturer>
 		<MPN>300-21000</MPN>
@@ -39205,7 +39115,7 @@ Power Bank
 		<Name>Eurolamp Ανεμιστήρας Ορθοστάτης 60W Διαμέτρου 40cm με Πλήκτρα Αφής και Τηλεχειριστήριο 300-20016</Name>
 		<URL>https://www.skroutz.gr/s/52592221/Eurolamp-300-20016-Anemistiras-Orthostatis-60W-Diametrou-40cm-me-Tilecheiristirio.html</URL>
 		<Image>https://a.scdn.gr/images/sku_main_images/052592/52592221/xlarge_20240606145046_eurolamp_300_20016_anemistiras_orthostatis_60w_diametrou_40cm_me_tilecheiristirio.jpeg</Image>
-		<Price>37.25634591</Price>
+		<Price>37.74</Price>
 		<Category>Ανεμιστήρες</Category>
 		<Manufacturer>EUROLAMP</Manufacturer>
 		<MPN>300-20016</MPN>
@@ -39237,7 +39147,7 @@ Power Bank
 		<URL>https://www.skroutz.gr/s/35171016/Eurolamp-300-20011-Anemistiras-Orthostatis-3-se-1-50W-Diametrou-40cm-me-Tilecheiristirio.html</URL>
 		<Image>https://b.scdn.gr/images/sku_main_images/035171/35171016/xlarge_20220510164644_eurolamp_300_20011_anemistiras_orthostatis_3_se_1_50w_diametrou_40cm_me_tilecheiristirio.jpeg</Image>
 		<Additional_Image>https://c.scdn.gr/images/sku_images/059915/59915180/xlarge_20220510164644_43f83dda.jpeg https://www.eurolamp.gr/_next/image?url=https%3A%2F%2Feurolampecom.blob.core.windows.net%2Fcatalog%2F300-20011_2.jpg%3F0x8DD9DDD80B2ADB3&amp;w=750&amp;q=100 https://www.eurolamp.gr/_next/image?url=https%3A%2F%2Feurolampecom.blob.core.windows.net%2Fcatalog%2F300-20011_4.jpg%3F0x8DD9DDD7A23AA91&amp;w=750&amp;q=100</Additional_Image>
-		<Price>48.99</Price>
+		<Price>55.95</Price>
 		<Category>Ανεμιστήρες</Category>
 		<Manufacturer>Eurolamp</Manufacturer>
 		<MPN>300-20011</MPN>
@@ -39317,7 +39227,7 @@ Power Bank
 		<URL>https://www.skroutz.gr/s/23079332/Eurolamp-147-29088-Anemistiras-Orthostatis-60W-Diametrou-40cm.html</URL>
 		<Image>https://b.scdn.gr/images/sku_main_images/023079/23079332/xlarge_20240408171140_eurolamp_147_29088_anemistiras_orthostatis_60w_diametrou_40cm.jpeg</Image>
 		<Additional_Image>https://d.scdn.gr/images/sku_images/093051/93051330/xlarge_20240408171141_408ffcbd.jpeg</Additional_Image>
-		<Price>23.39</Price>
+		<Price>26.58</Price>
 		<Category>Ανεμιστήρες</Category>
 		<Manufacturer>Eurolamp</Manufacturer>
 		<MPN>147-29088</MPN>
@@ -47106,7 +47016,7 @@ Eίναι το ιδανικότερο για τη παρασκευή ολόλε�
 		<MPN>1021</MPN>
 		<Weight>20 kg</Weight>
 		<Description>Πλήρης τροφή συντήρησης με γεύση κοτόπουλο για όλους τους τύπους σκύλων. Υψηλή περιεκτικότητα σε βιταμίνες, ιχνοστοιχεία και μεταλλικά άλατα. Κατάλληλη για ενήλικους σκύλους.</Description>
-		<Quantity>999</Quantity>
+		<Quantity>997</Quantity>
 		<Shipping_Lead_Time>0</Shipping_Lead_Time>
 	</product>
 	<product>
